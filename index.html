@@ -3,20 +3,21 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ChatGPT & OpenAI Codex — A Complete Field Guide</title>
+<title>ChatGPT &amp; OpenAI Codex: A Complete Field Guide</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;500;600;700;800;900&family=Libre+Franklin:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 <style>
   :root {
     --nav-bg: #0a0c0f;
     --accent: #10a37f;
+    --accent-ink: #0a7a5e;
     --accent-warm: #f59e0b;
     --accent-cool: #3b82f6;
     --body-bg: #f0f4f8;
     --card-bg: #ffffff;
     --text-dark: #111827;
     --text-mid: #374151;
-    --text-light: #6b7280;
+    --text-light: #5b6472;
     --border: #e5e7eb;
     --code-bg: #ecfdf5;
     --code-text: #065f46;
@@ -104,7 +105,7 @@
   .nav-tabs li button {
     background: none;
     border: none;
-    color: rgba(255,255,255,0.48);
+    color: rgba(255,255,255,0.7);
     font-family: 'Epilogue', sans-serif;
     font-weight: 600;
     font-size: 12.5px;
@@ -118,7 +119,7 @@
     white-space: nowrap;
   }
 
-  .nav-tabs li button:hover { color: rgba(255,255,255,0.8); }
+  .nav-tabs li button:hover { color: #fff; }
 
   .nav-tabs li button.active {
     color: var(--accent);
@@ -208,7 +209,7 @@
 
   .hero-sub {
     font-size: 16.5px;
-    color: rgba(255,255,255,0.58);
+    color: rgba(255,255,255,0.74);
     max-width: 580px;
     line-height: 1.75;
     margin-bottom: 36px;
@@ -245,7 +246,7 @@
   .section-label {
     font-family: 'Space Mono', monospace;
     font-size: 11px;
-    color: var(--accent);
+    color: var(--accent-ink);
     letter-spacing: 0.12em;
     text-transform: uppercase;
     margin-bottom: 8px;
@@ -364,7 +365,7 @@
     border: 1px solid #1a2332;
   }
 
-  pre .cm { color: #4b5563; font-style: italic; }
+  pre .cm { color: #8a97a8; font-style: italic; }
   pre .kw { color: #34d399; }
   pre .st { color: #fbbf24; }
   pre .nu { color: #60a5fa; }
@@ -395,8 +396,8 @@
   .sub-btn:hover { border-color: var(--accent); color: var(--accent); }
 
   .sub-btn.active {
-    background: var(--accent);
-    border-color: var(--accent);
+    background: var(--accent-ink);
+    border-color: var(--accent-ink);
     color: white;
   }
 
@@ -546,7 +547,7 @@
   .step-num {
     width: 28px;
     height: 28px;
-    background: var(--accent);
+    background: var(--accent-ink);
     color: white;
     border-radius: 50%;
     display: flex;
@@ -667,7 +668,7 @@
   .az-num-badge {
     width: 30px;
     height: 30px;
-    background: var(--accent);
+    background: var(--accent-ink);
     color: white;
     border-radius: 50%;
     display: flex;
@@ -724,7 +725,7 @@
 
   footer {
     background: var(--nav-bg);
-    color: rgba(255,255,255,0.3);
+    color: rgba(255,255,255,0.62);
     text-align: center;
     padding: 24px;
     font-family: 'Space Mono', monospace;
@@ -734,6 +735,64 @@
   }
 
   footer a { color: rgba(16,163,127,0.7); text-decoration: none; }
+
+  /* --- December 2026 additions --- */
+  button:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--accent-warm); outline-offset: 2px; }
+  .nav-tabs li button:focus-visible { outline-offset: -4px; }
+  .main { scroll-margin-top: 56px; }
+  .hero { padding-left: 0; padding-right: 0; }
+  .hero-inner { padding: 0 24px; }
+  .grid-2 { grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); }
+  .pricing-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); }
+  .feat-card p + p { margin-top: 9px; }
+  .plain-list { list-style: none; margin-bottom: 14px; }
+  .plain-list li { position: relative; padding: 4px 0 4px 20px; font-size: 14px; line-height: 1.7; color: var(--text-mid); }
+  .plain-list li::before { content: '→'; position: absolute; left: 0; color: var(--accent-ink); font-weight: 700; }
+  .was { color: var(--text-light); text-decoration: line-through; text-decoration-color: #b8c0cc; }
+  h3.solo { margin: 26px 0 12px; }
+
+  /* model size scale */
+  .scale { background: var(--card-bg); border: 1px solid var(--border); border-radius: 10px; margin-bottom: 22px; overflow: hidden; }
+  .scale-row { display: grid; grid-template-columns: 92px 1fr 150px; gap: 20px; align-items: center; padding: 16px 22px; border-bottom: 1px solid var(--border); }
+  .scale-row:last-child { border-bottom: none; }
+  .scale-name { font-family: 'Epilogue', sans-serif; font-weight: 900; font-size: 18px; letter-spacing: -0.01em; }
+  .scale-row p { margin: 0; font-size: 14px; line-height: 1.65; }
+  .scale-price { font-family: 'Space Mono', monospace; font-size: 12px; color: var(--text-mid); text-align: right; }
+  .scale-bar { height: 5px; border-radius: 3px; background: var(--accent); margin: 0 0 6px auto; }
+
+  /* calculator */
+  .calc { background: var(--nav-bg); border-radius: 10px; padding: 26px 28px; margin-bottom: 22px; color: #fff; }
+  .calc h3 { color: #fff; }
+  .calc > p { color: rgba(255,255,255,0.72); font-size: 14px; }
+  .calc-in { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 14px; margin-bottom: 20px; }
+  .calc-in label { font-size: 12.5px; color: rgba(255,255,255,0.75); display: block; }
+  .calc-in input { display: block; width: 100%; margin-top: 6px; background: #151a21; border: 1px solid #38424f; border-radius: 6px; color: #fff; font-family: 'Space Mono', monospace; font-size: 14px; padding: 10px 12px; }
+  .calc-out { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+  .calc-out div { border-top: 2px solid var(--accent); padding-top: 10px; }
+  .calc-out b { display: block; font-family: 'Epilogue', sans-serif; font-weight: 900; font-size: 22px; color: #fff; overflow-wrap: anywhere; }
+  .calc-out span { font-family: 'Space Mono', monospace; font-size: 11.5px; color: rgba(255,255,255,0.7); }
+
+  @media (max-width: 760px) {
+    .nav-inner { padding: 0 0 0 14px; }
+    .nav-title { display: none; }
+    .nav-logo { padding-right: 12px; margin-right: 4px; }
+    .nav-tabs li button { padding: 0 12px; }
+    .hero { padding: 40px 16px 36px; }
+    .hero-inner { padding: 0; }
+    .main { padding: 30px 16px 48px; }
+    .card { padding: 22px 18px; }
+    .model-card { grid-template-columns: 1fr; gap: 12px; }
+    .model-meta { flex-direction: row; align-items: center; flex-wrap: wrap; }
+    .scale-row { grid-template-columns: 1fr; gap: 6px; }
+    .scale-price { text-align: left; }
+    .scale-bar { margin-left: 0; }
+    .calc { padding: 22px 18px; }
+    .az-btn { padding: 15px 16px; }
+    .az-body { padding: 6px 16px 18px; }
+    tbody td, thead th { padding: 10px 12px; }
+    table { min-width: 520px; }
+  }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
 </style>
 </head>
 <body>
@@ -753,6 +812,7 @@
       <li><button onclick="switchTab('codex', this)">Codex</button></li>
       <li><button onclick="switchTab('api', this)">API</button></li>
       <li><button onclick="switchTab('pricing', this)">Pricing</button></li>
+      <li><button onclick="switchTab('safety', this)">Staying Safe</button></li>
       <li><button onclick="switchTab('az', this)">A–Z Example</button></li>
     </ul>
   </div>
@@ -760,1208 +820,829 @@
 
 <div class="hero">
   <div class="hero-inner">
-    <div style="display:flex; align-items:center; gap:14px; margin-bottom:16px;">
-      <div style="width:46px; height:46px; border-radius:11px; flex:none; display:flex; align-items:center; justify-content:center; font-weight:700; font-size:1.3rem; background:var(--nav-bg); color:var(--accent); font-family:'Epilogue',sans-serif;">C</div>
+    <div style="display:flex; align-items:center; gap:14px; margin-bottom:20px;">
+      <div style="width:46px; height:46px; border-radius:11px; flex:none; display:flex; align-items:center; justify-content:center; font-weight:800; font-size:1.3rem; background:var(--accent); color:var(--nav-bg); font-family:'Epilogue',sans-serif;">C</div>
       <div>
-        <div style="font-family:'Space Mono',monospace; font-size:0.7rem; letter-spacing:0.1em; text-transform:uppercase; opacity:0.65; margin-bottom:3px; color:var(--text-light);">AI Learning Series · Guide 19</div>
-        <div style="font-family:'Epilogue',sans-serif; font-weight:700; font-size:1.3rem; color:var(--text-dark);">The <span style="color:var(--accent);">ChatGPT</span> Guide</div>
+        <div style="font-family:'Space Mono',monospace; font-size:0.7rem; letter-spacing:0.1em; text-transform:uppercase; margin-bottom:3px; color:rgba(255,255,255,0.65);">AI Learning Series · Guide 19</div>
+        <div style="font-family:'Epilogue',sans-serif; font-weight:700; font-size:1.3rem; color:#fff;">The <span style="color:var(--accent);">ChatGPT</span> Guide</div>
       </div>
     </div>
-    <div class="hero-eyebrow">Updated June 2026</div>
+    <div class="hero-eyebrow">Updated December 2026</div>
     <h1>The Complete Guide to<br><em>ChatGPT &amp; OpenAI Codex</em></h1>
-    <p class="hero-sub">From conversational AI to autonomous coding agents — understand every model, feature, and capability in the OpenAI ecosystem, from first chat to production API.</p>
-    <div class="hero-chips">
-      <span class="hero-chip">GPT-5.5 Family</span>
-      <span class="hero-chip">Codex CLI</span>
-      <span class="hero-chip">Memory &amp; Projects</span>
-      <span class="hero-chip">Advanced Voice</span>
-      <span class="hero-chip">OpenAI API</span>
-      <span class="hero-chip">Custom GPTs</span>
-      <span class="hero-chip">Operator</span>
-    </div>
+    <p class="hero-sub">Start with your first chat. End with agents, code and the API. Updated for the models, plans and features of December 2026.</p>
+    <div class="hero-chips"><span class="hero-chip">GPT-6 Family</span><span class="hero-chip">Projects &amp; Memory</span><span class="hero-chip">Live Voice</span><span class="hero-chip">Plugins &amp; Skills</span><span class="hero-chip">Agents &amp; Dots</span><span class="hero-chip">Codex</span><span class="hero-chip">Responses API</span></div>
   </div>
 </div>
 
 <main class="main">
 
-<!-- ============================================================ -->
-<!-- TAB: OVERVIEW -->
-<!-- ============================================================ -->
+<!-- ===== TAB: OVERVIEW ===== -->
 <div id="tab-overview" class="tab-panel active">
-
-  <div class="section-label">Starting Point</div>
-  <h2>What is ChatGPT?</h2>
-  <p>ChatGPT is a conversational AI assistant made by <strong>OpenAI</strong>. You type (or speak) a message, and it responds with text, images, code, or spoken audio. Think of it less like a search engine — which retrieves pages that already exist — and more like a knowledgeable collaborator that <em>generates</em> a response from scratch, tailored to your exact question and context.</p>
-  <p>It's built on top of a family of large language models (LLMs) called <strong>GPT</strong> (Generative Pre-trained Transformer). Since its public launch in November 2022, ChatGPT became the fastest-growing consumer app in history. By 2026 it has over 500 million weekly active users and powers tools from writing assistance to autonomous software engineering.</p>
-
-  <div class="divider"></div>
-
-  <div class="section-label">How It Works</div>
-  <h2>The Anatomy of a Language Model</h2>
-  <p>You don't need to understand the math to use ChatGPT effectively, but knowing a few key concepts helps you get much better results.</p>
-
-  <div class="grid-2">
-    <div class="card card-accent">
-      <h3>Tokens — the unit of thought</h3>
-      <p>The model doesn't read text the way you do. It first breaks everything into <strong>tokens</strong> — small chunks that are roughly 3–4 characters or 0.75 words each. "Hello world" is 2 tokens. A 1,000-word essay is about 1,300 tokens. Why does this matter? Because models have a <em>context window</em> — the maximum number of tokens they can hold in "working memory" at once. GPT-5.5 supports over 1 million tokens, meaning it can process book-length documents in a single conversation.</p>
-    </div>
-    <div class="card card-accent">
-      <h3>Training — where knowledge comes from</h3>
-      <p>GPT models are trained on massive amounts of text from the internet, books, and code repositories. During training, the model learns patterns: which words follow which, how arguments are structured, how code syntax works. It doesn't memorise facts like a database — it learns statistical relationships. This is why it can write in any style, translate languages, and generate code, but can also confidently state things that are wrong (called <em>hallucinations</em>).</p>
-    </div>
-    <div class="card card-cool">
-      <h3>Inference — generating a response</h3>
-      <p>When you send a message, the model doesn't have a pre-written answer waiting. It generates your reply one token at a time, each token chosen based on the probability of what should come next, given everything before it. This is why responses feel fluid and contextual — and why the same prompt can produce slightly different outputs each time. A parameter called <strong>temperature</strong> controls how random this selection is: low temperature = more predictable, high temperature = more creative.</p>
-    </div>
-    <div class="card card-cool">
-      <h3>Reasoning models — thinking before answering</h3>
-      <p>Standard GPT models generate tokens continuously. <strong>Reasoning models</strong> (like GPT-5.5 Thinking) add a "thinking" phase first — they internally reason through the problem, explore alternatives, and check their logic before producing a final response. This takes longer but dramatically improves accuracy on maths, logic, multi-step code, and ambiguous questions. Think of it as the difference between blurting out the first thing that comes to mind versus pausing to think it through.</p>
-    </div>
-  </div>
-
-  <div class="divider"></div>
-
-  <div class="section-label">Key Concepts</div>
-  <h2>Terms You'll Encounter</h2>
-
-  <div class="card">
-    <div class="step-list">
-      <div class="step-item">
-        <div class="step-num">P</div>
-        <div>
-          <h4>Prompt</h4>
-          <p>The message you send to ChatGPT. A good prompt includes context, a clear task, and any constraints (format, length, tone). The better your prompt, the better the output — this practice is called <em>prompt engineering</em>.</p>
-        </div>
-      </div>
-      <div class="step-item">
-        <div class="step-num">C</div>
-        <div>
-          <h4>Context Window</h4>
-          <p>The total amount of text — your messages, ChatGPT's replies, and any uploaded files — that the model can "see" at once. If a conversation exceeds the context window, older messages get dropped. GPT-5.5 supports 1M+ tokens, enough to hold an entire novel.</p>
-        </div>
-      </div>
-      <div class="step-item">
-        <div class="step-num">H</div>
-        <div>
-          <h4>Hallucination</h4>
-          <p>When the model generates text that sounds confident but is factually wrong. LLMs don't "look things up" — they predict plausible-sounding continuations. Always verify important facts, especially dates, names, citations, and statistics.</p>
-        </div>
-      </div>
-      <div class="step-item">
-        <div class="step-num">S</div>
-        <div>
-          <h4>System Prompt / Instructions</h4>
-          <p>A hidden instruction given to the model before your conversation begins. It defines the model's persona, behaviour, and constraints. In ChatGPT's "Custom Instructions" and "Projects," you can set your own system prompt to give the model a consistent context across all your chats.</p>
-        </div>
-      </div>
-      <div class="step-item">
-        <div class="step-num">M</div>
-        <div>
-          <h4>Multimodal</h4>
-          <p>A model that understands multiple input types — text, images, audio, video, and files. GPT-5.5 is natively multimodal: you can paste a screenshot and ask "what's wrong with this chart?" or speak your question aloud and receive a spoken reply.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <div class="divider"></div>
-
-  <div class="section-label">Timeline</div>
-  <h2>A Brief History</h2>
-
-  <div class="tbl-wrap">
-    <table>
-      <thead><tr><th>Date</th><th>Milestone</th></tr></thead>
-      <tbody>
-        <tr><td><code>Nov 2022</code></td><td>ChatGPT launches publicly — 1M users in 5 days, fastest consumer app launch in history</td></tr>
-        <tr><td><code>Mar 2023</code></td><td>GPT-4 released — major leap in reasoning and factual accuracy</td></tr>
-        <tr><td><code>May 2024</code></td><td>GPT-4o ("omni") — native multimodal: real-time voice, image understanding, 2× faster</td></tr>
-        <tr><td><code>Sep 2024</code></td><td>OpenAI o1 — first public reasoning model ("thinking before answering")</td></tr>
-        <tr><td><code>Apr 2025</code></td><td>Codex CLI released — open-source terminal coding agent (74k+ GitHub stars in weeks)</td></tr>
-        <tr><td><code>Aug 2025</code></td><td>GPT-5 released — unifies reasoning + multimodal + agentic execution into one model</td></tr>
-        <tr><td><code>Mar 2026</code></td><td>GPT-5.4 — stronger coding, reasoning, and agentic workflows; Codex in ChatGPT web</td></tr>
-        <tr><td><code>Apr–May 2026</code></td><td>GPT-5.5 Instant + GPT-5.5 Thinking released; become the new default models</td></tr>
-        <tr><td><code>May 2026</code></td><td>Codex available in ChatGPT mobile app (iOS + Android); 4M+ weekly active developers</td></tr>
-      </tbody>
-    </table>
-  </div>
-
-  <div class="callout callout-tip">
-    <span class="ci">→</span>
-    <p><strong>ChatGPT vs. Google Search:</strong> Search finds existing pages. ChatGPT generates a new, synthesised answer. Use search for real-time news, specific citations, or shopping. Use ChatGPT for writing, coding, brainstorming, explaining concepts, and working with documents you upload.</p>
-  </div>
-
+<div class="section-label">Starting Point</div>
+<h2>What is ChatGPT?</h2>
+<p>ChatGPT is an AI assistant made by <strong>OpenAI</strong>. You type or speak. It answers with text, images, code, files or a voice.</p>
+<p>A search engine is like a librarian. It points you to pages that already exist. ChatGPT is more like a colleague. It listens to your question and writes a new answer for you. It can also open the web and read pages when it needs fresh facts.</p>
+<p>It runs on a family of large language models called <strong>GPT</strong>. That stands for Generative Pre-trained Transformer. ChatGPT launched in November 2022. By February 2026 it had about 900 million weekly users.</p>
+<p>The big shift in 2026 is this: ChatGPT no longer just answers. It can also <em>do</em> work. It makes files, uses websites, runs on a schedule and writes software.</p>
+<div class="divider"></div>
+<div class="section-label">Coming Back?</div>
+<h2>What Changed Since June 2026</h2>
+<p>The second half of 2026 was busy. If you learned ChatGPT before the summer, these are the changes that matter.</p>
+<div class="tbl-wrap"><table><thead><tr><th>Then (June 2026)</th><th>Now (December 2026)</th><th>What it means for you</th></tr></thead><tbody><tr><td><span class="was">GPT-5.5 models</span></td><td>GPT-6 family: Astra, Sol, Terra, Luna</td><td>GPT-5.5 left ChatGPT in October. See the Models tab.</td></tr>
+<tr><td><span class="was">Custom GPTs</span></td><td>Plugins, skills and projects</td><td>Custom GPTs stopped working on 11 December 2026.</td></tr>
+<tr><td><span class="was">Operator and agent mode</span></td><td>Agent work inside a normal chat, with a cloud browser</td><td>You no longer switch to a special mode.</td></tr>
+<tr><td><span class="was">Advanced Voice Mode</span></td><td>Live voice</td><td>Voice is now on every plan, including Free.</td></tr>
+<tr><td><span class="was">10 messages per 5 hours on Free</span></td><td>Unlimited text chats on Free</td><td>Limits now sit on the heavy work instead.</td></tr>
+<tr><td><span class="was">Tasks</span></td><td>Scheduled tasks, plus dots</td><td>A dot is an always-on assistant. It is new.</td></tr>
+<tr><td><span class="was">Team plan</span></td><td>Business plan</td><td>Two seat types: Standard and Premium.</td></tr></tbody></table></div>
+<div class="divider"></div>
+<div class="section-label">How It Works</div>
+<h2>Inside a Language Model</h2>
+<p>You don't need the maths. Four ideas are enough to get better results.</p>
+<div class="grid-2"><div class="card card-accent"><h3>Tokens: how it reads</h3>
+<p>The model cuts text into small pieces called <strong>tokens</strong>. One token is about three quarters of a word. So 1,000 words is about 1,300 tokens.</p>
+<p>Why care? Tokens set two things. They set how much the model can read at once. On the API, they also set what you pay.</p></div>
+<div class="card card-accent"><h3>Training: where it learned</h3>
+<p>GPT models learned from huge amounts of text and code. They learned patterns, not a list of facts.</p>
+<p>Think of a well-read person with no notes. They explain most things well. Sometimes they misremember, and still sound sure. When a model does this, we call it a <em>hallucination</em>.</p></div>
+<div class="card card-cool"><h3>Inference: how it answers</h3>
+<p>The model writes one token at a time. Each time it asks: what should come next?</p>
+<p>There is no stored answer waiting. That is why the same question can give two slightly different replies.</p></div>
+<div class="card card-cool"><h3>Reasoning: thinking first</h3>
+<p>Some questions need more than a quick reply. With <strong>reasoning</strong>, the model works through the problem before it answers.</p>
+<p>It is like doing the sum on scrap paper first. It takes longer and uses more of your allowance. It is much better for maths, code and planning.</p></div></div>
+<div class="divider"></div>
+<div class="section-label">Key Concepts</div>
+<h2>Words You Will Meet</h2>
+<div class="card"><div class="step-list"><div class="step-item"><div class="step-num">P</div>
+<div><h4>Prompt</h4>
+<p>The message you send. A good prompt gives context, a clear task and any limits, such as length or tone.</p></div></div>
+<div class="step-item"><div class="step-num">C</div>
+<div><h4>Context window</h4>
+<p>How much the model can hold in mind at once. Picture a desk. Papers that no longer fit fall off the edge. The size of the desk depends on your plan.</p></div></div>
+<div class="step-item"><div class="step-num">H</div>
+<div><h4>Hallucination</h4>
+<p>A confident answer that is wrong. Always check names, dates, numbers, quotes and sources.</p></div></div>
+<div class="step-item"><div class="step-num">I</div>
+<div><h4>Instructions</h4>
+<p>Standing notes the model reads before every chat. You can set them for your whole account or for one project.</p></div></div>
+<div class="step-item"><div class="step-num">A</div>
+<div><h4>Agent</h4>
+<p>An AI that takes steps, not just turns. It plans, uses tools, checks the result and carries on.</p></div></div>
+<div class="step-item"><div class="step-num">M</div>
+<div><h4>Multimodal</h4>
+<p>Able to work with more than text. ChatGPT handles images, files and voice. On paid plans it can also work with audio and video files.</p></div></div></div></div>
+<div class="divider"></div>
+<div class="section-label">First Win</div>
+<h2>A Prompt That Works</h2>
+<p>Most weak answers come from thin prompts. Compare these two.</p>
+<div class="grid-2"><div class="card card-warm"><h3>Thin</h3>
+<pre><span class="st">Write an email about the delay.</span></pre>
+<p>ChatGPT has to guess who it is for, why it is late and how you sound.</p></div>
+<div class="card card-accent"><h3>Useful</h3>
+<pre><span class="st">Write an email to our client, Tom.
+The website launch moves from 3 to 10 March.
+Reason: the payment test failed twice.
+Tone: calm and direct. Under 120 words.
+End with one question about his calendar.</span></pre>
+<p>Who, what, why, tone, length and ending. Six facts, one good draft.</p></div></div>
+<div class="divider"></div>
+<div class="section-label">Timeline</div>
+<h2>A Short History</h2>
+<div class="tbl-wrap"><table><thead><tr><th>Date</th><th>What happened</th></tr></thead><tbody><tr><td><code>Nov 2022</code></td><td>ChatGPT opens to the public. One million people join in five days.</td></tr>
+<tr><td><code>Mar 2023</code></td><td>GPT-4 arrives. A big step up in reasoning.</td></tr>
+<tr><td><code>May 2024</code></td><td>GPT-4o works with text, images and voice in one model.</td></tr>
+<tr><td><code>Sep 2024</code></td><td>o1 is the first public OpenAI model that thinks before it answers.</td></tr>
+<tr><td><code>Apr–May 2025</code></td><td>Codex arrives: first the terminal tool, then the cloud version.</td></tr>
+<tr><td><code>Aug 2025</code></td><td>GPT-5 joins quick answers and reasoning in one system.</td></tr>
+<tr><td><code>Apr 2026</code></td><td>GPT-5.5 is released. It becomes the default for everyone in May.</td></tr>
+<tr><td><code>Jul 2026</code></td><td>GPT-5.6 brings the names Sol, Terra and Luna. ChatGPT Work launches. The Codex app joins the ChatGPT desktop app.</td></tr>
+<tr><td><code>Sep 2026</code></td><td>GPT-6 Astra is released. Dots, the always-on assistants, are introduced.</td></tr>
+<tr><td><code>Oct 2026</code></td><td>Free users get GPT-6.</td></tr>
+<tr><td><code>Dec 2026</code></td><td>GPT-6.3 Astra is released. Custom GPTs retire. Chat and Work become one conversation.</td></tr></tbody></table></div>
+<div class="callout callout-tip"><span class="ci">→</span><p><strong>ChatGPT or a search engine?</strong> Use search when you want a certain page, a shop or a live score. Use ChatGPT to write, explain, compare, plan or work with your own files. For news, ask ChatGPT to search the web and show its sources.</p></div>
 </div>
 
-<!-- ============================================================ -->
-<!-- TAB: MODELS -->
-<!-- ============================================================ -->
+<!-- ===== TAB: MODELS ===== -->
 <div id="tab-models" class="tab-panel">
-
-  <div class="section-label">Current Lineup</div>
-  <h2>GPT-5.5 — The Active Model Family</h2>
-  <p>As of mid-2026, all active ChatGPT consumer models belong to the <strong>GPT-5</strong> generation. OpenAI has retired all GPT-4 variants (including GPT-4o, o3, and GPT-4.1) from the consumer interface, though they remain available via the API for existing integrations. Here's what's currently live in ChatGPT:</p>
-
-  <div class="model-card">
-    <div>
-      <h4>GPT-5.5 Instant</h4>
-      <p>The default model for all plans, from Free to Enterprise. Optimised for speed, fluency, and everyday tasks — writing, summarising, Q&amp;A, coding assistance, image analysis. Handles most prompts exceptionally well at low latency. Replaces GPT-5.3 Instant as the system default.</p>
-    </div>
-    <div class="model-meta">
-      <span class="badge b-green">Default</span>
-      <span class="badge b-gray">All Plans</span>
-    </div>
-  </div>
-
-  <div class="model-card">
-    <div>
-      <h4>GPT-5.5 Thinking</h4>
-      <p>A reasoning-first model that internally deliberates before responding. Best for complex multi-step problems: advanced maths, logic puzzles, legal analysis, code architecture decisions, and anything requiring careful planning. Slower than Instant, but significantly more accurate on hard tasks. Available to Plus plans and above.</p>
-    </div>
-    <div class="model-meta">
-      <span class="badge b-amber">Reasoning</span>
-      <span class="badge b-blue">Plus+</span>
-    </div>
-  </div>
-
-  <div class="model-card">
-    <div>
-      <h4>GPT-5.5 Pro</h4>
-      <p>Research-grade model with maximum capability. Used for deep analysis, frontier coding tasks, and long-horizon agentic work. Powers Codex Pro mode. Also has enhanced document understanding and can process book-length contexts with fine-grained recall. Available exclusively to Pro ($200/month) and Enterprise subscribers.</p>
-    </div>
-    <div class="model-meta">
-      <span class="badge b-purple">Pro-Only</span>
-      <span class="badge b-red">$200+</span>
-    </div>
-  </div>
-
-  <div class="divider"></div>
-
-  <div class="section-label">Understanding the Difference</div>
-  <h2>When to Use Each Model</h2>
-
-  <div class="tbl-wrap">
-    <table>
-      <thead>
-        <tr>
-          <th>Task</th>
-          <th>GPT-5.5 Instant</th>
-          <th>GPT-5.5 Thinking</th>
-          <th>GPT-5.5 Pro</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>Email drafting</td>
-          <td><span class="badge b-green">Best choice</span></td>
-          <td>Overkill</td>
-          <td>Overkill</td>
-        </tr>
-        <tr>
-          <td>Coding features/bugs</td>
-          <td><span class="badge b-green">Good</span></td>
-          <td><span class="badge b-green">Better</span></td>
-          <td><span class="badge b-green">Best</span></td>
-        </tr>
-        <tr>
-          <td>Multi-step maths</td>
-          <td>Risky (hallucinations)</td>
-          <td><span class="badge b-green">Best choice</span></td>
-          <td><span class="badge b-green">Best choice</span></td>
-        </tr>
-        <tr>
-          <td>Document analysis (100+ pages)</td>
-          <td><span class="badge b-green">Good</span></td>
-          <td><span class="badge b-green">Good</span></td>
-          <td><span class="badge b-green">Best</span></td>
-        </tr>
-        <tr>
-          <td>Creative writing</td>
-          <td><span class="badge b-green">Best choice</span></td>
-          <td>Good but slower</td>
-          <td>Overkill</td>
-        </tr>
-        <tr>
-          <td>Agentic code tasks (Codex)</td>
-          <td>Limited</td>
-          <td><span class="badge b-green">Good</span></td>
-          <td><span class="badge b-green">Best</span></td>
-        </tr>
-        <tr>
-          <td>Quick Q&amp;A / chat</td>
-          <td><span class="badge b-green">Best choice</span></td>
-          <td>Slower than needed</td>
-          <td>Slower than needed</td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-
-  <div class="divider"></div>
-
-  <div class="section-label">For Developers</div>
-  <h2>API Model Availability</h2>
-  <p>While GPT-4 variants have been retired from the consumer ChatGPT interface, <strong>they remain available via the OpenAI API</strong> for developers who have existing integrations or specific needs. This separation of consumer and API availability is intentional — it gives developers time to migrate without breaking production systems.</p>
-
-  <div class="tbl-wrap">
-    <table>
-      <thead>
-        <tr>
-          <th>API Model</th>
-          <th>Input (per 1M tokens)</th>
-          <th>Output (per 1M tokens)</th>
-          <th>Best For</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td><code>gpt-5.5-instant</code></td>
-          <td>~$5.00</td>
-          <td>~$15.00</td>
-          <td>Default choice for new apps</td>
-        </tr>
-        <tr>
-          <td><code>gpt-5.5-thinking</code></td>
-          <td>~$15.00</td>
-          <td>~$60.00</td>
-          <td>Complex reasoning tasks</td>
-        </tr>
-        <tr>
-          <td><code>gpt-4o</code></td>
-          <td>$2.50</td>
-          <td>$10.00</td>
-          <td>Existing integrations (legacy)</td>
-        </tr>
-        <tr>
-          <td><code>gpt-4o-mini</code></td>
-          <td>$0.15</td>
-          <td>$0.60</td>
-          <td>High-volume, cost-sensitive apps</td>
-        </tr>
-        <tr>
-          <td><code>o3</code></td>
-          <td>$20.00</td>
-          <td>$80.00</td>
-          <td>Frontier reasoning (legacy)</td>
-        </tr>
-        <tr>
-          <td><code>gpt-5.3-codex</code></td>
-          <td>Included in Codex CLI</td>
-          <td>—</td>
-          <td>Codex CLI default model</td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-
-  <div class="callout callout-info">
-    <span class="ci">↳</span>
-    <p><strong>Note on API pricing:</strong> API pricing is separate from your ChatGPT subscription. A $20/month ChatGPT Plus account doesn't include API credits. You need a separate OpenAI Platform account and add a payment method to use the API. See the API tab for setup steps.</p>
-  </div>
-
+<div class="section-label">Current Lineup</div>
+<h2>The GPT-6 Family</h2>
+<p>Model names look messy. There is a simple trick. <strong>The number is the generation. The word is the size.</strong></p>
+<p>So “GPT-6.3 Astra” means generation 6.3, largest size. Think of shirts. The number is this year's collection. Astra, Sol, Terra and Luna are XL, L, M and S.</p>
+<div class="scale"><div class="scale-row"><div class="scale-name">Astra</div>
+<p>The strongest, and the most expensive to run. For hard code, deep analysis and long agent work. Newest version: <strong>GPT-6.3</strong>, 11 December 2026.</p>
+<div class="scale-price"><div class="scale-bar" style="width:100%"></div>$8 in / $40 out</div></div>
+<div class="scale-row"><div class="scale-name">Sol</div>
+<p>The everyday workhorse. Paid chats start here. Newest version: <strong>GPT-6.2</strong>.</p>
+<div class="scale-price"><div class="scale-bar" style="width:48%"></div>$2 in / $10 out</div></div>
+<div class="scale-row"><div class="scale-name">Terra</div>
+<p>Light and quick. Good at reading images and natural writing. Newest version: <strong>GPT-6.1</strong>.</p>
+<div class="scale-price"><div class="scale-bar" style="width:30%"></div>$1 in / $5 out</div></div>
+<div class="scale-row"><div class="scale-name">Luna</div>
+<p>Tiny and very cheap. It runs everyday chat on Free and Go. Newest version: <strong>GPT-6</strong>.</p>
+<div class="scale-price"><div class="scale-bar" style="width:10%"></div>$0.10 in / $0.50 out</div></div></div>
+<div class="callout callout-info"><span class="ci">↳</span><p><strong>What are those prices?</strong> They are API prices per million tokens. You don't pay them inside ChatGPT. They are here because they show the size gap clearly. Astra costs 80 times more to run than Luna.</p></div>
+<div class="divider"></div>
+<div class="section-label">In ChatGPT</div>
+<h2>What You See in the App</h2>
+<p>The app hides most of this. You don't pick a model from a long list. You pick how hard it should think.</p>
+<div class="tbl-wrap"><table><thead><tr><th>Plan</th><th>Your starting model</th><th>Your choices</th></tr></thead><tbody><tr><td>Free and Go</td><td>GPT-6 Luna</td><td>Instant answers, plus a <strong>Think</strong> button for harder questions</td></tr>
+<tr><td>Plus and Business</td><td>GPT-6.2 Sol</td><td>Sol at <strong>Instant, Medium or High</strong>. Then GPT-6.3 Astra at <strong>Light or Medium</strong></td></tr>
+<tr><td>Pro</td><td>GPT-6.2 Sol</td><td>All of the above, plus a <strong>Pro</strong> step: Astra at its highest thinking level</td></tr></tbody></table></div>
+<p>Some older versions can still be picked by name on paid plans. Most people never need them. Menus also change often, so yours may look a little different.</p>
+<div class="divider"></div>
+<div class="section-label">Choosing</div>
+<h2>How Hard Should It Think?</h2>
+<div class="tbl-wrap"><table><thead><tr><th>Your task</th><th>Start with</th><th>Why</th></tr></thead><tbody><tr><td>Email, rewording, quick questions</td><td><span class="badge b-green">Instant</span></td><td>Fast, and text chats on Instant are unlimited</td></tr>
+<tr><td>Brainstorming, first drafts</td><td><span class="badge b-green">Instant</span></td><td>Speed beats depth. You will edit anyway</td></tr>
+<tr><td>Comparing options, planning a project</td><td><span class="badge b-blue">Medium</span></td><td>Needs a few steps of thought</td></tr>
+<tr><td>Making a file or using a website</td><td><span class="badge b-blue">Medium or higher</span></td><td>Agent work needs at least Medium</td></tr>
+<tr><td>Maths, logic, tricky code</td><td><span class="badge b-amber">High</span></td><td>Errors grow with every step. Thinking catches them</td></tr>
+<tr><td>The hard one that High got wrong</td><td><span class="badge b-purple">Astra</span></td><td>Move up only when you have seen a real miss</td></tr></tbody></table></div>
+<div class="callout callout-tip"><span class="ci">→</span><p><strong>Simple rule:</strong> start low and climb. If Instant gets it right, stop there. Higher levels are slower and use up your allowance faster.</p></div>
+<div class="divider"></div>
+<div class="section-label">Memory Size</div>
+<h2>How Much Can It Read?</h2>
+<p>You may have read that these models handle a million tokens. That is true on the API. Inside ChatGPT you get less, and it depends on your plan.</p>
+<div class="tbl-wrap"><table><thead><tr><th>Plan</th><th>Instant</th><th>With reasoning</th><th>Rough size with reasoning</th></tr></thead><tbody><tr><td>Free</td><td>27K tokens</td><td>Not listed</td><td>—</td></tr>
+<tr><td>Go and Plus</td><td>54K tokens</td><td>256K tokens</td><td>About 320 pages</td></tr>
+<tr><td>Pro</td><td>128K tokens</td><td>400K tokens</td><td>About 680 pages</td></tr>
+<tr><td>API</td><td>1.05M tokens</td><td>1.05M tokens</td><td>Over 1,000 pages</td></tr></tbody></table></div>
+<div class="callout callout-warn"><span class="ci">!</span><p><strong>Bigger is not always better.</strong> A model can lose small details in a huge pile of text. For careful work, send the pages that matter. Then ask for quotes you can check.</p></div>
+<div class="divider"></div>
+<div class="section-label">Gone</div>
+<h2>Retired Models</h2>
+<p>OpenAI removes old models quickly now. This matters if you follow an older tutorial.</p>
+<div class="tbl-wrap"><table><thead><tr><th>Model</th><th>Left ChatGPT</th></tr></thead><tbody><tr><td>GPT-4o, GPT-4.1, o4-mini, GPT-5</td><td>13 February 2026</td></tr>
+<tr><td>GPT-5.2</td><td>12 June 2026</td></tr>
+<tr><td>o3</td><td>26 August 2026</td></tr>
+<tr><td>GPT-5.5</td><td>14 October 2026</td></tr>
+<tr><td>GPT-5.6 Sol and Terra</td><td>23 December 2026</td></tr></tbody></table></div>
+<p>The API has its own dates. The first GPT-5 models and o3 were switched off there on 11 December 2026. If you build with the API, check OpenAI's deprecations page a few times a year.</p>
 </div>
 
-<!-- ============================================================ -->
-<!-- TAB: FEATURES -->
-<!-- ============================================================ -->
+<!-- ===== TAB: FEATURES ===== -->
 <div id="tab-features" class="tab-panel">
+<div class="section-label">What ChatGPT Can Do</div>
+<h2>Core Features</h2>
+<p>ChatGPT started as a chat box. Today it is closer to a small office. It has a memory, a phone line, a design desk and people who run errands. Here is each part.</p>
+<div class="sub-tabs"><button class="sub-btn active" onclick="switchSub('features', 'mem', this)">Memory &amp; Projects</button><button class="sub-btn" onclick="switchSub('features', 'agent', this)">Agents &amp; Dots</button><button class="sub-btn" onclick="switchSub('features', 'plug', this)">Plugins &amp; Skills</button><button class="sub-btn" onclick="switchSub('features', 'voice', this)">Voice, Vision &amp; Images</button><button class="sub-btn" onclick="switchSub('features', 'res', this)">Search &amp; Research</button></div>
+<div id="features-mem" class="sub-panel active"><div class="grid-2"><div class="card card-accent"><h3>Memory</h3>
+<p>ChatGPT can remember things about you between chats. Your job, your style, your ongoing work.</p>
+<p><strong>To add something,</strong> just say it: <em>“Remember that I prefer short answers.”</em></p>
+<p><strong>To check or delete it,</strong> open Settings and look for Personalization. Do this now and then. An old memory can quietly bend new answers.</p></div>
+<div class="card card-cool"><h3>Projects</h3>
+<p>A project is a folder with a brain. It holds chats, files and its own instructions.</p>
+<p>Say you have a client called Acme. Make a project. Add their brand guide. Write “Use Acme's formal tone.” Every chat inside now knows this.</p>
+<p>Projects are on every plan. The number of files per project grows with your plan.</p></div></div>
+<div class="card "><h3>Set Up Your First Project</h3>
+<div class="step-list"><div class="step-item"><div class="step-num">1</div>
+<p>Select <strong>New project</strong> in the sidebar. Use a clear name, such as “Kitchen Renovation”.</p></div>
+<div class="step-item"><div class="step-num">2</div>
+<p>Add <strong>instructions</strong>. Say what the project is for, who reads the results and what to avoid.</p></div>
+<div class="step-item"><div class="step-num">3</div>
+<p>Upload the <strong>files</strong> it should know. Add only what matters. Old drafts cause confusion.</p></div>
+<div class="step-item"><div class="step-num">4</div>
+<p>Start a <strong>chat inside the project</strong>. Use one chat per topic, so each stays focused.</p></div></div></div>
+<div class="tbl-wrap"><table><thead><tr><th></th><th>Memory</th><th>Project</th></tr></thead><tbody><tr><td>Covers</td><td>All your chats</td><td>Only chats in that folder</td></tr>
+<tr><td>Best for</td><td>Facts about <strong>you</strong></td><td>Facts about <strong>one piece of work</strong></td></tr>
+<tr><td>Example</td><td>“I write in British English”</td><td>“The budget is €12,000”</td></tr>
+<tr><td>Holds files?</td><td>No</td><td>Yes</td></tr></tbody></table></div></div>
+<div id="features-agent" class="sub-panel"><p>An assistant answers. An <strong>agent</strong> takes steps. ChatGPT now has three ways to do work for you. The difference is <em>when</em> they work.</p>
+<div class="tbl-wrap"><table><thead><tr><th></th><th>Work in a chat</th><th>Scheduled task</th><th>Dot</th></tr></thead><tbody><tr><td>Think of it as</td><td>Asking a colleague for one thing</td><td>A standing order</td><td>A colleague with a job role</td></tr>
+<tr><td>When it works</td><td>Now, while you wait or do something else</td><td>At a set time, or when an app event happens</td><td>All the time, between chats</td></tr>
+<tr><td>You give it</td><td>One goal</td><td>One job and a schedule</td><td>An ongoing responsibility</td></tr>
+<tr><td>Example</td><td>“Turn these notes into a 6-slide deck”</td><td>“Every Monday at 8, brief me on UX news”</td><td>“Look after my sales tracker”</td></tr>
+<tr><td>Plans</td><td>Plus and up. Limited on Free and Go, in the desktop app</td><td>Go and up</td><td>Plus and up, age 18+</td></tr></tbody></table></div>
+<div class="grid-2"><div class="card card-accent"><h3>Work in a Chat</h3>
+<p>Until December 2026 this was a separate tab called ChatGPT Work. Now it is part of a normal chat. Set thinking to <strong>Medium or higher</strong> and ask for a result.</p>
+<p>It can research, use your connected apps and make documents, slides and spreadsheets. It also has its own cloud browser, so it can use websites.</p>
+<p>This replaced Operator and agent mode.</p></div>
+<div class="card card-cool"><h3>Scheduled Tasks</h3>
+<p>A reminder only pings you. A scheduled task does the work and brings you the result.</p>
+<p>Just ask in plain words: <em>“Every Friday at 16:00, list my open questions from this project.”</em></p>
+<p>You can see, change and pause tasks under <strong>Scheduled</strong>.</p></div></div>
+<div class="card card-warm"><h3>Dots</h3>
+<p>A dot is an always-on assistant. OpenAI introduced dots in September 2026 and opened them to Plus on 2 December.</p>
+<p>Your dot has its own computer in the cloud. It uses the apps you connect. It messages you when it needs a decision. It can also have its own email address.</p>
+<p><strong>Start small.</strong> Give it one low-risk job, such as watching a price. Read its Activity page for a week. Only then give it more. Dots are not open in every region yet, so check your account.</p></div>
+<div class="callout callout-warn"><span class="ci">!</span><p><strong>An agent can make a real mistake.</strong> A wrong answer wastes a minute. A wrong email reaches a person. Keep approvals on for sending, paying and deleting. The Staying Safe tab explains more.</p></div></div>
+<div id="features-plug" class="sub-panel"><div class="card card-warm"><h3>Custom GPTs Are Gone</h3>
+<p>Custom GPTs were small, pre-briefed versions of ChatGPT. OpenAI retired them on <strong>11 December 2026</strong>, on all plans. Some company workspaces have a short delay.</p>
+<p>Your old chats with them stay in your history. The GPTs no longer run. Three things now do their job.</p></div>
+<div class="tbl-wrap"><table><thead><tr><th></th><th>Project</th><th>Skill</th><th>Plugin</th></tr></thead><tbody><tr><td>What it is</td><td>A folder with context</td><td>A saved way of doing a task</td><td>A package you install</td></tr>
+<tr><td>Like</td><td>A client file</td><td>A recipe card</td><td>An app for your phone</td></tr>
+<tr><td>Holds</td><td>Chats, files, instructions</td><td>Steps, examples, scripts</td><td>Skills and app connections</td></tr>
+<tr><td>Use it when</td><td>You keep coming back to the same work</td><td>You repeat the same task</td><td>You want to share it, or connect an app</td></tr></tbody></table></div>
+<div class="grid-2"><div class="card "><h3>Use a Plugin</h3>
+<div class="step-list"><div class="step-item"><div class="step-num">1</div>
+<p>Open <strong>Plugins</strong> in the sidebar.</p></div>
+<div class="step-item"><div class="step-num">2</div>
+<p>Search for a tool you already use, such as your calendar.</p></div>
+<div class="step-item"><div class="step-num">3</div>
+<p>Install it. Read what it may access before you agree.</p></div>
+<div class="step-item"><div class="step-num">4</div>
+<p>In a chat, type <code>@</code> and its name to call it.</p></div></div></div>
+<div class="card "><h3>Make Your Own</h3>
+<div class="step-list"><div class="step-item"><div class="step-num">1</div>
+<p>Install <strong>Plugin Creator</strong> from the directory.</p></div>
+<div class="step-item"><div class="step-num">2</div>
+<p>Start a chat with <code>@plugin-creator</code>.</p></div>
+<div class="step-item"><div class="step-num">3</div>
+<p>Describe the job. Paste your old GPT instructions if you still have them.</p></div>
+<div class="step-item"><div class="step-num">4</div>
+<p>Test it on three real examples. Fix what it gets wrong.</p></div></div></div></div>
+<p>Making plugins needs Go or higher. Making separate skills is offered to Business, Enterprise and Edu workspaces. A skill is just a folder with a text file called <code>SKILL.md</code>. This is what one looks like:</p>
+<pre>---
+name: weekly-client-update
+description: Use when I ask for a weekly update for a client.
+---
 
-  <div class="section-label">What ChatGPT Can Do</div>
-  <h2>Core Features</h2>
-  <p>ChatGPT is no longer just a chat window. Over time it has grown into a full platform with persistent memory, organisational workspaces, voice interaction, image generation, autonomous tasks, and computer control. Here's a breakdown of each major feature.</p>
-
-  <div class="sub-tabs">
-    <button class="sub-btn active" onclick="switchSub('features', 'mem', this)">Memory &amp; Projects</button>
-    <button class="sub-btn" onclick="switchSub('features', 'voice', this)">Voice &amp; Vision</button>
-    <button class="sub-btn" onclick="switchSub('features', 'gpts', this)">Custom GPTs</button>
-    <button class="sub-btn" onclick="switchSub('features', 'agent', this)">Tasks &amp; Operator</button>
-  </div>
-
-  <!-- Sub: Memory & Projects -->
-  <div id="features-mem" class="sub-panel active">
-
-    <div class="grid-2">
-      <div class="card card-accent">
-        <h3>Memory</h3>
-        <p>ChatGPT can remember facts about you across conversations. Tell it your name, job, preferred writing style, or ongoing projects — and it will automatically apply that context to every future conversation without you needing to re-explain.</p>
-        <p><strong>How it works:</strong> ChatGPT maintains a list of "memory entries." You can view, edit, and delete them at any time in <strong>Settings → Personalization → Manage Memory</strong>. You can also say "remember that I prefer bullet points" mid-conversation, and it will save that immediately.</p>
-        <p><strong>What it doesn't do:</strong> Memory doesn't carry the full content of past conversations. It stores summaries and specific facts you've either told it to remember, or that it decided were worth saving.</p>
-      </div>
-      <div class="card card-cool">
-        <h3>Projects</h3>
-        <p>Projects are persistent workspaces inside ChatGPT. Think of them like "folders with a brain" — each project has its own set of instructions, uploaded files, and conversation history.</p>
-        <p><strong>Example:</strong> Create a Project called "Client: Acme Corp" and upload their brand guidelines, past reports, and a system prompt like "Always write in Acme's formal corporate tone." Every conversation inside that project will automatically use that context.</p>
-        <p><strong>Projects vs. Memory:</strong> Memory applies globally across all chats. Projects apply only to conversations within that specific project. Projects are better for organised, ongoing work. Memory is better for personal preferences.</p>
-      </div>
-    </div>
-
-    <div class="card">
-      <h3>Setting Up Your First Project</h3>
-      <div class="step-list">
-        <div class="step-item">
-          <div class="step-num">1</div>
-          <p>In the ChatGPT sidebar, click <strong>+ New Project</strong> (or find it under the project icon). Give it a clear name — e.g. "Research: Market Analysis 2026."</p>
-        </div>
-        <div class="step-item">
-          <div class="step-num">2</div>
-          <p>Under <strong>Project Instructions</strong>, write a system prompt. This is like a persistent briefing note. Example: <em>"This project is for quarterly market research. Always cite sources. Respond in professional report language. Use the attached style guide when formatting."</em></p>
-        </div>
-        <div class="step-item">
-          <div class="step-num">3</div>
-          <p>Upload any reference files — PDFs, spreadsheets, style guides, previous reports. ChatGPT will reference these automatically in conversations within the project.</p>
-        </div>
-        <div class="step-item">
-          <div class="step-num">4</div>
-          <p>Start a new chat within the project. Every chat here inherits your instructions and files. You can have multiple independent chats within one project.</p>
-        </div>
-      </div>
-    </div>
-
-    <div class="callout callout-tip">
-      <span class="ci">→</span>
-      <p><strong>Pro tip:</strong> Projects don't replace Custom GPTs — they complement them. A Project is a personal organisational workspace. A Custom GPT is a shareable, deployable assistant you can publish for others to use. See the Custom GPTs tab for details.</p>
-    </div>
-
-  </div>
-
-  <!-- Sub: Voice & Vision -->
-  <div id="features-voice" class="sub-panel">
-
-    <div class="grid-2">
-      <div class="card card-accent">
-        <h3>Advanced Voice Mode</h3>
-        <p>Have a real, spoken conversation with ChatGPT — not text-to-speech, but actual back-and-forth dialogue. Advanced Voice Mode uses a speech-native model that listens, understands nuance, responds, and can be interrupted mid-sentence, just like a real conversation.</p>
-        <p><strong>Unique capabilities:</strong> Live camera sharing (hold your phone up and ask about what you're seeing), screen sharing (ask for help with what's on your computer), near real-time responses, and 9 distinct voice personalities to choose from.</p>
-        <p><strong>Availability:</strong> Advanced Voice is available to Plus, Pro, and Team plans. Free users get limited access to a basic voice mode.</p>
-      </div>
-      <div class="card card-cool">
-        <h3>Vision — Seeing What You See</h3>
-        <p>GPT-5.5 is natively multimodal, meaning you can send images, screenshots, photos, charts, and diagrams directly in your conversation. The model can describe, analyse, compare, and extract information from visual content.</p>
-        <p><strong>Practical uses:</strong> Debugging a confusing UI screenshot, extracting data from a chart image, analysing a photo of a handwritten whiteboard, reading a product label in a foreign language, understanding error messages, or reviewing design mockups.</p>
-        <p><strong>File types supported:</strong> JPG, PNG, GIF, WebP, PDF (as images). You can paste images directly from your clipboard.</p>
-      </div>
-    </div>
-
-    <div class="card card-warm">
-      <h3>Image Generation — GPT Image 1.5</h3>
-      <p>ChatGPT can generate images natively through <strong>GPT Image 1.5</strong>, which replaced DALL-E 3 in late 2025. Unlike DALL-E (a separate diffusion model), GPT Image 1.5 is integrated directly into the GPT model's multimodal architecture — meaning it understands context from your entire conversation, not just a single text prompt.</p>
-      <p><strong>What's different from DALL-E:</strong> Because it's conversationally aware, you can say "make her look more professional" and it understands who "she" refers to. It can also combine text and image editing in the same conversation — generate a logo, then ask "remove the text from the bottom."</p>
-      <p><strong>Access:</strong> Image generation is available on Plus plans and above. Free users get a limited number of generated images per day.</p>
-    </div>
-
-    <div class="callout callout-info">
-      <span class="ci">↳</span>
-      <p><strong>Voice + Vision combined:</strong> With Advanced Voice Mode active, you can hold up your phone and say "what's wrong with this circuit board?" ChatGPT will look at the live camera feed, hear your question, and speak a reply — all in real time. This is genuinely useful for field work, repairs, and on-the-go analysis.</p>
-    </div>
-
-  </div>
-
-  <!-- Sub: Custom GPTs -->
-  <div id="features-gpts" class="sub-panel">
-
-    <div class="card card-accent">
-      <h3>What Are Custom GPTs?</h3>
-      <p>Custom GPTs are specialised versions of ChatGPT that you configure with a specific persona, instructions, knowledge base, and tools. Once built, they appear as a named assistant in the ChatGPT interface — you can keep them private, share them with your team, or publish them publicly in the GPT Store.</p>
-      <p>Think of a Custom GPT as a "pre-briefed expert." Instead of explaining your context every time, the GPT has it baked in. You can build a Customer Support GPT that knows your company's products, a Fitness Coach GPT that remembers your injuries and goals, or a Legal Reviewer GPT trained on your jurisdiction's templates.</p>
-    </div>
-
-    <div class="grid-2">
-      <div class="card">
-        <h3>Building a Custom GPT</h3>
-        <div class="step-list">
-          <div class="step-item">
-            <div class="step-num">1</div>
-            <p>Go to <strong>chatgpt.com → Explore GPTs → Create</strong>. You'll enter the GPT Builder.</p>
-          </div>
-          <div class="step-item">
-            <div class="step-num">2</div>
-            <p><strong>Configure:</strong> Write a name, description, and detailed system instructions. The instructions define personality, scope, and behaviour rules.</p>
-          </div>
-          <div class="step-item">
-            <div class="step-num">3</div>
-            <p><strong>Add knowledge:</strong> Upload files (PDFs, CSVs, docs) that the GPT can reference. These are added to a vector knowledge base.</p>
-          </div>
-          <div class="step-item">
-            <div class="step-num">4</div>
-            <p><strong>Enable tools:</strong> Choose from Web Browsing, Image Generation, or Code Interpreter. You can also add custom Actions (API calls to external services).</p>
-          </div>
-          <div class="step-item">
-            <div class="step-num">5</div>
-            <p><strong>Publish:</strong> Set visibility (Only me / Anyone with link / Public in GPT Store). Public GPTs are discoverable by all ChatGPT users.</p>
-          </div>
-        </div>
-      </div>
-      <div class="card">
-        <h3>Custom GPT Actions</h3>
-        <p>Actions let your GPT call external APIs — making it a genuine integration point. When a user asks a question, the GPT can <em>call a live API</em> and incorporate real-time data into its response.</p>
-        <p><strong>Example:</strong> A travel agent GPT can call a flights API to check live prices, a weather API for destination forecasts, and a hotel API for availability — all from a single natural language conversation.</p>
-        <p>You define Actions using an OpenAPI schema (the same format used for REST API documentation). No extra coding framework required — just describe your endpoints.</p>
-
-        <div class="callout callout-warn" style="margin-top: 16px; margin-bottom: 0;">
-          <span class="ci">!</span>
-          <p><strong>Actions are Plus+ only.</strong> Building GPTs with external API Actions requires a ChatGPT Plus subscription or above. Free users can use public GPTs but cannot create ones with Actions.</p>
-        </div>
-      </div>
-    </div>
-
-  </div>
-
-  <!-- Sub: Tasks & Operator -->
-  <div id="features-agent" class="sub-panel">
-
-    <div class="grid-2">
-      <div class="card card-accent">
-        <h3>Tasks — Scheduled AI Work</h3>
-        <p>Tasks lets ChatGPT work on your behalf on a schedule — even when you're not actively using the app. You define what to do and when, and ChatGPT executes it autonomously and notifies you of the result.</p>
-        <p><strong>What you can schedule:</strong> Daily news briefings, weekly research summaries, recurring reminders with AI-generated content, periodic data analysis on uploaded files, or monitoring-style checks ("every Monday morning, summarise the top 5 AI news stories and email me a summary").</p>
-        <p><strong>How it's different from a calendar reminder:</strong> A reminder just pings you. A Task actually does the work — it runs a complete ChatGPT conversation, uses tools if needed, and delivers a finished output.</p>
-        <p><strong>Access:</strong> Tasks is available to Plus and Pro plans.</p>
-      </div>
-      <div class="card card-warm">
-        <h3>Operator — Computer Control</h3>
-        <p>Operator is ChatGPT's computer-use capability: it can operate a web browser or desktop applications on your behalf. Describe a task in plain English, and Operator will click, type, scroll, and navigate to complete it.</p>
-        <p><strong>Example tasks:</strong> "Fill in this form on my insurance portal," "Research the top 10 competitors and build me a comparison table," "Book a restaurant reservation for Saturday at 7pm," or "Download my invoices from this supplier's portal."</p>
-        <p><strong>Important caveats:</strong> Operator runs in a sandboxed environment — it does not have access to your actual desktop unless you explicitly grant it. It's best for web-based tasks. Complex native desktop interactions may require the Codex CLI approach instead. Available to Pro users in stages through 2026.</p>
-      </div>
-    </div>
-
-    <div class="callout callout-info">
-      <span class="ci">↳</span>
-      <p><strong>The agentic direction:</strong> Tasks and Operator represent OpenAI's push toward ChatGPT that takes actions, not just answers. The next few years will see this capability expand significantly — think of it as ChatGPT gradually gaining the ability to manage more of your digital life autonomously, with your oversight at each step.</p>
-    </div>
-
-  </div>
-
+<span class="cm"># Weekly client update</span>
+1. Read this week's notes in the project.
+2. Write three parts: Done, Next, Needs a decision.
+3. Keep it under 150 words. No jargon.
+4. If a date is missing, ask me. Do not guess.</pre>
+<div class="callout callout-tip"><span class="ci">→</span><p><strong>Not sure which one?</strong> Start with a project. It takes two minutes and works on every plan. Move to a plugin when someone else wants the same thing.</p></div></div>
+<div id="features-voice" class="sub-panel"><div class="grid-2"><div class="card card-accent"><h3>Live Voice</h3>
+<p>You can talk to ChatGPT like a phone call. You can interrupt it, change your mind or ask it to slow down.</p>
+<p>The old Standard and Advanced voices retired on 11 December 2026. Voice now runs on a model called <strong>GPT-Live</strong>.</p>
+<p><strong>Free and Go:</strong> audio on web, desktop and phone.<br><strong>Plus and Pro:</strong> also camera and screen sharing, in the phone apps.</p></div>
+<div class="card card-cool"><h3>Vision</h3>
+<p>Drop in a photo, a screenshot or a chart. Then ask about it.</p>
+<p>Good uses: an error message, a whiteboard photo, a foreign menu, a confusing form.</p>
+<p>Be careful with small print and exact numbers in charts. It can misread them. Paid plans can also work with audio and video files.</p></div></div>
+<div class="card card-warm"><h3>Images</h3>
+<p>ChatGPT can make and edit pictures in the same chat. Because it knows the conversation, you can edit by talking.</p>
+<pre><span class="st">A poster for a village bread fair. Warm, hand-printed look.
+...
+Good. Make the loaf bigger and change the date to 14 June.</span></pre>
+<p>Images are limited on Free, with more on Go. On Plus and up, it can think before it draws. That helps with layout and with words inside the picture. Still, always proofread the text in an image.</p></div>
+<div class="callout callout-info"><span class="ci">↳</span><p><strong>Try both together.</strong> On a phone with Plus, point the camera at a flat-pack shelf. Ask: “Which piece goes next?” It sees the parts and talks you through it.</p></div></div>
+<div id="features-res" class="sub-panel"><div class="grid-2"><div class="card card-accent"><h3>Web Search</h3>
+<p>ChatGPT can look things up and link its sources. It often decides by itself. You can also ask: <em>“Search the web for this.”</em></p>
+<p>Open at least one source when the answer matters. A real link can still be misread.</p></div>
+<div class="card card-cool"><h3>Deep Research</h3>
+<p>This is the long version. It reads many pages and writes a report with sources. It takes minutes, not seconds.</p>
+<p>Free and Go get a small amount. Plus gets more. Pro gets the most. Use it for market scans, product choices and background reading.</p></div></div>
+<div class="card "><h3>A Good Research Request</h3>
+<pre><span class="st">Compare three heat pumps for a 110 m² terraced house in the Netherlands.
+Use sources from the last 12 months.
+Show a table: price, noise, yearly running cost, warranty.
+Mark every number you are unsure about.
+Finish with the two questions I should ask an installer.</span></pre>
+<p>It has a goal, limits, a format and a way to show doubt. The line about unsure numbers is the most useful one.</p></div></div>
 </div>
 
-<!-- ============================================================ -->
-<!-- TAB: CODEX -->
-<!-- ============================================================ -->
+<!-- ===== TAB: CODEX ===== -->
 <div id="tab-codex" class="tab-panel">
+<div class="section-label">OpenAI's Coding Agent</div>
+<h2>What is Codex?</h2>
+<p>Codex is OpenAI's agent for software. You describe a change. It reads your project, edits the files, runs the tests and shows you the result.</p>
+<p>You don't have to be a developer to use it. But you do need to check what it made. This tab shows how to do that safely.</p>
+<p>It is included in every plan. Free and Go get a small amount, in the desktop app. Plus and up share one allowance between ChatGPT and Codex.</p>
+<div class="sub-tabs"><button class="sub-btn active" onclick="switchSub('codex', 'how', this)">How It Works</button><button class="sub-btn" onclick="switchSub('codex', 'cli', this)">Codex CLI</button><button class="sub-btn" onclick="switchSub('codex', 'agents', this)">AGENTS.md</button><button class="sub-btn" onclick="switchSub('codex', 'cloud', this)">Codex Cloud</button></div>
+<div id="codex-how" class="sub-panel active"><div class="card card-accent"><h3>A Loop, Not a Guess</h3>
+<p>Old coding tools finished your line. Codex finishes your <em>task</em>. It works like a careful junior developer. It reads first, makes a change, runs the tests and tries again if they fail.</p></div>
+<div class="grid-2"><div class="card "><h3>The Loop</h3>
+<div class="step-list"><div class="step-item"><div class="step-num">1</div>
+<p><strong>Read.</strong> It looks through your files and your AGENTS.md notes.</p></div>
+<div class="step-item"><div class="step-num">2</div>
+<p><strong>Plan.</strong> It works out what must change, and what could break.</p></div>
+<div class="step-item"><div class="step-num">3</div>
+<p><strong>Act.</strong> It edits files and runs commands inside a safe area.</p></div>
+<div class="step-item"><div class="step-num">4</div>
+<p><strong>Check.</strong> It reads the result. If a test fails, it fixes it and repeats.</p></div>
+<div class="step-item"><div class="step-num">5</div>
+<p><strong>Show.</strong> You get a diff, which is a list of what changed. You decide.</p></div></div></div>
+<div class="card "><h3>Good Jobs and Bad Jobs</h3>
+<p><strong>Good at:</strong></p>
+<ul class="plain-list"><li>Small features in an existing project</li>
+<li>Writing tests</li>
+<li>Fixing a bug you can describe</li>
+<li>Renaming and tidying across many files</li>
+<li>Explaining code you did not write</li></ul>
+<p><strong>Keep a human on:</strong></p>
+<ul class="plain-list"><li>Logins, payments and private data</li>
+<li>Big design decisions</li>
+<li>Anything you could not review yourself</li></ul></div></div>
+<h3 class="solo">Where You Can Use It</h3>
+<div class="tbl-wrap"><table><thead><tr><th>Place</th><th>Best for</th><th>Where the work runs</th></tr></thead><tbody><tr><td><strong>ChatGPT desktop app</strong></td><td>Most people. You see files, diffs and chats side by side</td><td>Your computer</td></tr>
+<tr><td><strong>Codex CLI</strong></td><td>People who like the terminal, and scripts</td><td>Your computer</td></tr>
+<tr><td><strong>IDE extension</strong></td><td>Working inside your code editor</td><td>Your computer</td></tr>
+<tr><td><strong>Codex Cloud</strong></td><td>Long jobs, many jobs at once, or starting from your phone</td><td>OpenAI’s servers</td></tr></tbody></table></div>
+<div class="callout callout-warn"><span class="ci">!</span><p><strong>“Local” does not mean private.</strong> The CLI edits files on your machine. But the model runs at OpenAI. So the parts of your code it reads are sent there. Keep passwords and keys out of the project folder.</p></div></div>
+<div id="codex-cli" class="sub-panel"><div class="card card-accent"><h3>Codex CLI</h3>
+<p>The CLI is Codex in your terminal. It is free, open source and runs on macOS, Linux and Windows. You pay through your ChatGPT plan or an API key.</p></div>
+<h3 class="solo">Install and Start</h3>
+<pre><span class="cm"># macOS or Linux</span>
+curl -fsSL https://chatgpt.com/codex/install.sh | sh
 
-  <div class="section-label">OpenAI's Coding Agent</div>
-  <h2>What is OpenAI Codex?</h2>
-  <p>OpenAI Codex (2026) is an autonomous software engineering agent — it doesn't just help you write code, it <em>writes and runs code on your behalf</em>. Give it a task like "add user authentication to my app" and it will read your repository, plan the changes, write multi-file diffs, run tests, and propose a pull request.</p>
-  <p>This is a significant upgrade from earlier "autocomplete" style coding tools. Codex is a full agent — it has memory of your codebase, executes commands, iterates on failures, and asks for clarification when it's unsure. It's available in two forms: a <strong>web interface inside ChatGPT</strong> (cloud-based, no local setup needed) and a <strong>CLI tool</strong> (runs in your terminal, works directly with your local files).</p>
-
-  <div class="stats-row">
-    <div class="stat-box">
-      <div class="stat-num">74k+</div>
-      <div class="stat-lbl">GitHub stars (CLI)</div>
-    </div>
-    <div class="stat-box">
-      <div class="stat-num">4M+</div>
-      <div class="stat-lbl">Weekly active developers</div>
-    </div>
-    <div class="stat-box">
-      <div class="stat-num">14.5M</div>
-      <div class="stat-lbl">Monthly npm downloads</div>
-    </div>
-    <div class="stat-box">
-      <div class="stat-num">May 2026</div>
-      <div class="stat-lbl">Mobile availability</div>
-    </div>
-  </div>
-
-  <div class="sub-tabs">
-    <button class="sub-btn active" onclick="switchSub('codex', 'what', this)">How Codex Works</button>
-    <button class="sub-btn" onclick="switchSub('codex', 'web', this)">Codex in ChatGPT</button>
-    <button class="sub-btn" onclick="switchSub('codex', 'cli', this)">Codex CLI</button>
-  </div>
-
-  <!-- Sub: How Codex Works -->
-  <div id="codex-what" class="sub-panel active">
-
-    <div class="card card-accent">
-      <h3>Under the Hood — codex-1</h3>
-      <p>Codex runs on a model called <strong>codex-1</strong>, a derivative of the o3 reasoning model specifically fine-tuned on software engineering tasks. Because it's based on a reasoning model rather than a standard LLM, Codex can plan across multiple files, anticipate test failures, and recover from errors — all before producing output.</p>
-      <p>When you give Codex a task, it doesn't just write code immediately. It first <em>reads the repository</em> to understand structure and conventions, then plans a series of steps, then executes them — editing files, running commands, observing output — iterating until it's satisfied with the result. This loop is called an <strong>agentic workflow</strong>.</p>
-    </div>
-
-    <div class="grid-2">
-      <div class="card">
-        <h3>The Codex Task Loop</h3>
-        <div class="step-list">
-          <div class="step-item">
-            <div class="step-num">1</div>
-            <p><strong>Read:</strong> Codex scans the repository — file structure, key files, existing conventions, any CODEX.md instruction file you've provided.</p>
-          </div>
-          <div class="step-item">
-            <div class="step-num">2</div>
-            <p><strong>Plan:</strong> It reasons through the task: what files need changing, what tests need updating, what dependencies might be affected.</p>
-          </div>
-          <div class="step-item">
-            <div class="step-num">3</div>
-            <p><strong>Execute:</strong> In a sandboxed environment, it edits files and runs commands (build, test, lint). It observes the output and adjusts if something fails.</p>
-          </div>
-          <div class="step-item">
-            <div class="step-num">4</div>
-            <p><strong>Propose:</strong> Once satisfied, it presents a diff for your review. You approve, reject, or request modifications.</p>
-          </div>
-        </div>
-      </div>
-      <div class="card">
-        <h3>What Codex Can Handle</h3>
-        <p><strong>Strong at:</strong></p>
-        <ul style="list-style: none; padding: 0; margin-bottom: 12px;">
-          <li style="padding: 4px 0; font-size: 14px; color: var(--text-mid);">→ Adding new features to existing codebases</li>
-          <li style="padding: 4px 0; font-size: 14px; color: var(--text-mid);">→ Writing and updating unit/integration tests</li>
-          <li style="padding: 4px 0; font-size: 14px; color: var(--text-mid);">→ Refactoring and renaming at scale</li>
-          <li style="padding: 4px 0; font-size: 14px; color: var(--text-mid);">→ Fixing known bugs with a clear description</li>
-          <li style="padding: 4px 0; font-size: 14px; color: var(--text-mid);">→ Answering questions about the codebase</li>
-          <li style="padding: 4px 0; font-size: 14px; color: var(--text-mid);">→ Documentation generation</li>
-        </ul>
-        <p><strong>Still needs human oversight for:</strong></p>
-        <ul style="list-style: none; padding: 0;">
-          <li style="padding: 4px 0; font-size: 14px; color: var(--text-mid);">→ Ambiguous product decisions</li>
-          <li style="padding: 4px 0; font-size: 14px; color: var(--text-mid);">→ Security-sensitive changes</li>
-          <li style="padding: 4px 0; font-size: 14px; color: var(--text-mid);">→ Major architectural decisions</li>
-          <li style="padding: 4px 0; font-size: 14px; color: var(--text-mid);">→ Novel, undocumented systems</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="callout callout-warn">
-      <span class="ci">!</span>
-      <p><strong>Your code stays local (CLI) or sandboxed (web):</strong> In CLI mode, Codex only sends your prompts and high-level context to the model — not your full source code. In web mode, it operates in a cloud sandbox isolated from your production environment. Always review diffs before merging.</p>
-    </div>
-
-  </div>
-
-  <!-- Sub: Codex in ChatGPT -->
-  <div id="codex-web" class="sub-panel">
-
-    <div class="card card-accent">
-      <h3>Codex Inside ChatGPT — The Cloud Agent</h3>
-      <p>When you open ChatGPT (Plus or higher), you'll see a <strong>Codex</strong> option in the sidebar. This is a fully cloud-based coding agent. You connect it to your GitHub repository (or upload a zip), describe your task in plain English, and Codex works asynchronously in a cloud sandbox — you can start a task and come back later to review the result.</p>
-      <p>This is different from the CLI: there's no local installation required, it runs entirely in the browser, and it can handle tasks in parallel. Start five tasks, go get coffee, return to five pull requests ready for review.</p>
-    </div>
-
-    <div class="grid-2">
-      <div class="card">
-        <h3>Getting Started (Web)</h3>
-        <div class="step-list">
-          <div class="step-item">
-            <div class="step-num">1</div>
-            <p>Open <strong>chatgpt.com</strong>, click <strong>Codex</strong> in the left sidebar. Requires Plus, Pro, Team, or Enterprise.</p>
-          </div>
-          <div class="step-item">
-            <div class="step-num">2</div>
-            <p>Connect your GitHub account and choose the repository to work on. Codex will clone it into a cloud sandbox.</p>
-          </div>
-          <div class="step-item">
-            <div class="step-num">3</div>
-            <p>Type your task in plain English: <em>"Add input validation to the registration form and write tests for each validation rule."</em></p>
-          </div>
-          <div class="step-item">
-            <div class="step-num">4</div>
-            <p>Codex runs in the background. You'll get a notification when it's done. Review the proposed diff and merge, edit, or reject it.</p>
-          </div>
-        </div>
-      </div>
-      <div class="card">
-        <h3>Parallel Tasks</h3>
-        <p>One of the most powerful web Codex features is <strong>parallelism</strong>. Because each task runs in its own isolated cloud sandbox, you can run many tasks simultaneously:</p>
-        <ul style="list-style: none; padding: 0;">
-          <li style="padding: 5px 0; font-size: 14px; color: var(--text-mid);">→ Task 1: "Write unit tests for the auth module"</li>
-          <li style="padding: 5px 0; font-size: 14px; color: var(--text-mid);">→ Task 2: "Fix the broken CSV export function"</li>
-          <li style="padding: 5px 0; font-size: 14px; color: var(--text-mid);">→ Task 3: "Update all API endpoint documentation"</li>
-          <li style="padding: 5px 0; font-size: 14px; color: var(--text-mid);">→ Task 4: "Refactor the payment module for clarity"</li>
-        </ul>
-        <p style="margin-top: 12px; font-size: 14px; color: var(--text-mid);">All four run simultaneously. You review results as they finish. No more waiting on one task to start the next.</p>
-      </div>
-    </div>
-
-    <div class="callout callout-tip">
-      <span class="ci">→</span>
-      <p><strong>CODEX.md:</strong> Just like a README helps humans understand a project, a <code>CODEX.md</code> file in your repository helps Codex understand your conventions, coding standards, testing requirements, and off-limits areas. Add one to get dramatically better results.</p>
-    </div>
-
-  </div>
-
-  <!-- Sub: Codex CLI -->
-  <div id="codex-cli" class="sub-panel">
-
-    <div class="card card-accent">
-      <h3>Codex CLI — Your Terminal Coding Agent</h3>
-      <p>Codex CLI is an open-source Node.js tool that runs in your terminal. It reads your local repository, proposes file changes, executes commands (with your approval), and iterates until the task is done — all from your command line. Unlike the web version, it works directly with your local files and is fully open-source.</p>
-    </div>
-
-    <h3 style="margin-bottom: 12px;">Installation</h3>
-
-    <pre><span class="cm"># Prerequisites: Node.js 22+</span>
-<span class="cm"># Install Codex CLI globally</span>
+<span class="cm"># Or with npm, on any system</span>
 npm install -g @openai/codex
 
-<span class="cm"># Set your OpenAI API key</span>
-export OPENAI_API_KEY="sk-..."
-
-<span class="cm"># Verify installation</span>
-codex --version</pre>
-
-    <h3 style="margin: 20px 0 12px;">Running Your First Task</h3>
-
-    <pre><span class="cm"># Navigate to your project</span>
+<span class="cm"># Go to your project and start</span>
 cd my-project
+codex</pre>
+<p>The first time, choose <strong>Sign in with ChatGPT</strong>. You don't need an API key. Then type a small, safe question, such as “Tell me about this project”.</p>
+<div class="callout callout-warn"><span class="ci">!</span><p><strong>Older Mac?</strong> Support for Intel Macs ends on 15 January 2027. Existing installs keep working, but they won't be supported.</p></div>
+<h3 class="solo">Two Safety Dials</h3>
+<p>Old guides mention “suggest” and “full-auto” modes. Those are gone. Now there are two separate settings.</p>
+<p>Think of a workshop. The <strong>sandbox</strong> is the room: where may it go? <strong>Approvals</strong> are the rule on the door: when must it ask you?</p>
+<div class="tbl-wrap"><table><thead><tr><th>Sandbox</th><th>What Codex can do</th><th>Use it for</th></tr></thead><tbody><tr><td><code>read-only</code></td><td>Look, but not touch</td><td>Learning a new codebase</td></tr>
+<tr><td><code>workspace-write</code></td><td>Edit files in this folder and run normal commands. No internet by default</td><td>Daily work</td></tr>
+<tr><td><code>danger-full-access</code></td><td>Everything you can do</td><td>Almost never. Only on a throwaway machine</td></tr></tbody></table></div>
+<pre><span class="cm"># Look around safely</span>
+codex --sandbox read-only --ask-for-approval on-request
 
-<span class="cm"># Run in suggest mode (default — safest)</span>
-<span class="cm"># Codex proposes changes, nothing runs without your approval</span>
-codex -- <span class="st">"add a rate limiting middleware to the Express router"</span>
+<span class="cm"># Normal work: edits this folder, asks before leaving it</span>
+codex --sandbox workspace-write --ask-for-approval on-request
 
-<span class="cm"># Auto-edit mode — applies file edits automatically</span>
-<span class="cm"># but still asks for confirmation before running commands</span>
-codex --approval-mode auto-edit -- <span class="st">"rename all instances of UserModel to User"</span>
+<span class="cm"># One job without a conversation, good for scripts</span>
+codex exec --sandbox workspace-write "write unit tests for utils/date.py"</pre>
+<h3 class="solo">Handy Commands Inside Codex</h3>
+<div class="tbl-wrap"><table><thead><tr><th>Type</th><th>What it does</th></tr></thead><tbody><tr><td><code>/init</code></td><td>Creates an AGENTS.md file for you</td></tr>
+<tr><td><code>/model</code></td><td>Chooses the model and how hard it thinks</td></tr>
+<tr><td><code>/permissions</code></td><td>Changes what it may do without asking</td></tr>
+<tr><td><code>/review</code></td><td>Checks your changes for problems</td></tr>
+<tr><td><code>/status</code></td><td>Shows the current setup</td></tr></tbody></table></div></div>
+<div id="codex-agents" class="sub-panel"><div class="card card-accent"><h3>AGENTS.md: Your House Rules</h3>
+<p>Codex reads a file called <code>AGENTS.md</code> before it starts. It is like the note you leave for a house-sitter. Where things are, how things work, what not to touch.</p>
+<p>The name is exact. It is <strong>not</strong> CODEX.md, as some old guides say. Put it in the main folder of your project. Run <code>/init</code> to get a first draft.</p></div>
+<pre><span class="cm"># AGENTS.md</span>
 
-<span class="cm"># Full auto mode — runs autonomously (use with caution)</span>
-codex --approval-mode full-auto -- <span class="st">"write unit tests for the auth module"</span></pre>
+<span class="cm">## Project</span>
+Web shop API. Node.js, Express, TypeScript, PostgreSQL.
 
-    <div class="grid-2">
-      <div class="card">
-        <h3>Approval Modes</h3>
-        <div class="tbl-wrap" style="margin-bottom: 0;">
-          <table>
-            <thead><tr><th>Mode</th><th>File edits</th><th>Shell commands</th></tr></thead>
-            <tbody>
-              <tr><td><code>suggest</code> (default)</td><td>Manual approval</td><td>Manual approval</td></tr>
-              <tr><td><code>auto-edit</code></td><td>Auto-applied</td><td>Manual approval</td></tr>
-              <tr><td><code>full-auto</code></td><td>Auto-applied</td><td>Auto-runs (sandboxed)</td></tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-      <div class="card">
-        <h3>The CODEX.md Convention</h3>
-        <p>Place a <code>codex.md</code> file in your project root. Codex reads this before every task. Use it to specify:</p>
-        <ul style="list-style: none; padding: 0;">
-          <li style="padding: 4px 0; font-size: 14px; color: var(--text-mid);">→ Coding conventions and style guides</li>
-          <li style="padding: 4px 0; font-size: 14px; color: var(--text-mid);">→ Test framework and commands to run</li>
-          <li style="padding: 4px 0; font-size: 14px; color: var(--text-mid);">→ Files/directories that should never be modified</li>
-          <li style="padding: 4px 0; font-size: 14px; color: var(--text-mid);">→ Environment variables and setup notes</li>
-          <li style="padding: 4px 0; font-size: 14px; color: var(--text-mid);">→ Project architecture overview</li>
-        </ul>
-      </div>
-    </div>
+<span class="cm">## Commands</span>
+- Install: npm install
+- Test: npm test
+- Check style: npm run lint
 
-    <h3 style="margin: 20px 0 12px;">Example codex.md</h3>
+<span class="cm">## Rules</span>
+- Check all input before it reaches the database.
+- Every new endpoint needs three tests: works, bad input, no login.
+- Run the tests before you say you are done.
 
-    <pre><span class="cm"># codex.md — Instructions for the Codex AI agent</span>
-
-<span class="kw">## Project</span>
-Node.js + Express REST API. TypeScript. PostgreSQL via Prisma ORM.
-
-<span class="kw">## Conventions</span>
-- Use async/await, not callbacks
-- All new endpoints require input validation with Zod
-- Controllers in /src/controllers, services in /src/services
-- No direct DB calls in controllers — always go through services
-
-<span class="kw">## Testing</span>
-Run tests with: <span class="st">npm test</span>
-Framework: Jest + Supertest
-- Every new endpoint needs at least 3 tests: success, validation error, auth error
-
-<span class="kw">## Never modify</span>
-- /prisma/migrations/* (these are locked)
-- .env files (never read or write secrets)
-- package-lock.json</pre>
-
-    <div class="callout callout-info">
-      <span class="ci">↳</span>
-      <p><strong>Privacy note:</strong> In CLI mode, your source code stays on your machine. Only your prompts and high-level project context (structure, file names) are sent to the API. Full file contents are read locally and not transmitted unless the model specifically needs them to complete a task — and you retain approval control throughout.</p>
-    </div>
-
-  </div>
+<span class="cm">## Do not touch</span>
+- prisma/migrations/
+- any .env file</pre>
+<div class="grid-2"><div class="card "><h3>What Makes It Good</h3>
+<ul class="plain-list"><li>Real commands it can run</li>
+<li>Rules you can check with yes or no</li>
+<li>Short. One page is plenty</li></ul></div>
+<div class="card "><h3>What Makes It Weak</h3>
+<ul class="plain-list"><li>“Write clean code.” Too vague to follow</li>
+<li>Long history of the project</li>
+<li>Rules that disagree with each other</li></ul></div></div>
+<div class="callout callout-tip"><span class="ci">→</span><p><strong>Grow it from mistakes.</strong> When Codex gets something wrong twice, add one line. After a month you have a file that fits your project.</p></div></div>
+<div id="codex-cloud" class="sub-panel"><div class="card card-accent"><h3>Codex Cloud</h3>
+<p>You hand over a task and close the laptop. Codex works on a copy of your project on OpenAI’s servers. Later you review the result. It needs Plus or higher.</p>
+<p>Each task gets its own space. So you can run several at once without them bumping into each other.</p></div>
+<div class="grid-2"><div class="card "><h3>Getting Started</h3>
+<div class="step-list"><div class="step-item"><div class="step-num">1</div>
+<p>Open <strong>Codex</strong> in ChatGPT and connect your GitHub account.</p></div>
+<div class="step-item"><div class="step-num">2</div>
+<p>Choose a repository. Set up an <strong>environment</strong>, which is the tools your project needs.</p></div>
+<div class="step-item"><div class="step-num">3</div>
+<p>Describe one task in plain words.</p></div>
+<div class="step-item"><div class="step-num">4</div>
+<p>Come back to a diff. Ask for changes or open a pull request.</p></div></div></div>
+<div class="card "><h3>Many Tasks at Once</h3>
+<p>Good tasks for running side by side don't touch the same files:</p>
+<ul class="plain-list"><li>“Write tests for the login module”</li>
+<li>“Fix the broken CSV export”</li>
+<li>“Update the API docs”</li></ul>
+<p>Bad mix: two tasks that both rewrite the payment code. You would have to untangle them by hand.</p></div></div>
+<div class="callout callout-tip"><span class="ci">→</span><p><strong>Extra pair of eyes:</strong> Codex can also review pull requests on GitHub. It is a good first pass. It does not replace a person who knows the product.</p></div></div>
 </div>
 
-<!-- ============================================================ -->
-<!-- TAB: API -->
-<!-- ============================================================ -->
+<!-- ===== TAB: API ===== -->
 <div id="tab-api" class="tab-panel">
+<div class="section-label">For Developers</div>
+<h2>The OpenAI API</h2>
+<p>ChatGPT is the restaurant. The API is the kitchen door. You send an order from your own app and get a dish back. Your users never see ChatGPT.</p>
+<p>You pay for each request, by the token. For most people this is a separate bill from ChatGPT. Pro and Business plans now include some monthly API credit.</p>
+<div class="tbl-wrap"><table><thead><tr><th>Use ChatGPT when</th><th>Use the API when</th></tr></thead><tbody><tr><td>You do the task yourself</td><td>Your app or script does it</td></tr>
+<tr><td>You do it a few times a day</td><td>It runs hundreds of times</td></tr>
+<tr><td>You want to talk it through</td><td>You want the same steps every time</td></tr></tbody></table></div>
+<div class="divider"></div>
+<h3 style="margin-bottom:14px;">1. Get an API Key</h3>
+<div class="step-list"><div class="step-item"><div class="step-num">1</div>
+<p>Go to <strong>platform.openai.com</strong> and log in.</p></div>
+<div class="step-item"><div class="step-num">2</div>
+<p>Add a payment method. Set a <strong>monthly spending limit</strong> before anything else.</p></div>
+<div class="step-item"><div class="step-num">3</div>
+<p>Open <strong>API keys</strong> and create a new key. Copy it now. You see it only once.</p></div>
+<div class="step-item"><div class="step-num">4</div>
+<p>Save it as an environment variable. Never paste it into your code.</p></div></div>
+<pre><span class="cm"># macOS or Linux</span>
+export OPENAI_API_KEY="your_api_key_here"
 
-  <div class="section-label">For Developers</div>
-  <h2>The OpenAI API</h2>
-  <p>The OpenAI API lets you embed GPT models directly into your own applications. Instead of users visiting chatgpt.com, they interact with a product you build — and the AI intelligence comes from calling OpenAI's models in the background. Your ChatGPT subscription and your API access are <em>completely separate</em> — you'll need a distinct API account and payment method.</p>
+<span class="cm"># Windows PowerShell (then open a new window)</span>
+setx OPENAI_API_KEY "your_api_key_here"
 
-  <div class="card card-accent">
-    <h3>What the API Gives You</h3>
-    <p>With the API, you can build: intelligent search features, document summarisers, code review bots, customer support assistants, email drafting tools, data extraction pipelines, and much more. You control the model's behaviour entirely through system prompts, and you pay per token of input and output — not a flat monthly fee.</p>
-  </div>
-
-  <div class="divider"></div>
-
-  <h3 style="margin-bottom: 14px;">1. Get Your API Key</h3>
-
-  <div class="step-list">
-    <div class="step-item">
-      <div class="step-num">1</div>
-      <p>Go to <strong>platform.openai.com</strong> → Sign up or log in (separate from chatgpt.com accounts)</p>
-    </div>
-    <div class="step-item">
-      <div class="step-num">2</div>
-      <p>Navigate to <strong>API Keys</strong> in the dashboard → Click <strong>Create new secret key</strong></p>
-    </div>
-    <div class="step-item">
-      <div class="step-num">3</div>
-      <p>Copy and save the key immediately — it won't be shown again. Store it as an environment variable, never hard-code it in your source files.</p>
-    </div>
-    <div class="step-item">
-      <div class="step-num">4</div>
-      <p>Add a <strong>payment method</strong> under Billing. New accounts start with free credits; after that, you pay per use.</p>
-    </div>
-  </div>
-
-  <div class="divider"></div>
-
-  <h3 style="margin-bottom: 14px;">2. Your First API Call</h3>
-
-  <p>Here's the simplest possible call — sending a message and getting a reply back. The pattern is identical regardless of which GPT model you use.</p>
-
-  <pre><span class="cm"># Install the OpenAI Python SDK</span>
+<span class="cm"># Install the Python library</span>
 pip install openai</pre>
+<div class="divider"></div>
+<h3 style="margin-bottom:14px;">2. Your First Call</h3>
+<p>OpenAI's current way in is the <strong>Responses API</strong>. You give it a model, some instructions and an input. Here it is in Python.</p>
+<pre><span class="kw">from</span> openai <span class="kw">import</span> OpenAI
 
-  <pre><span class="cm"># basic_chat.py</span>
-<span class="kw">from</span> openai <span class="kw">import</span> OpenAI
+client = OpenAI()  <span class="cm"># reads your key from OPENAI_API_KEY</span>
 
-client = OpenAI()  <span class="cm"># reads OPENAI_API_KEY from environment</span>
-
-response = client.chat.completions.create(
-    model=<span class="st">"gpt-4o"</span>,          <span class="cm"># or "gpt-5.5-instant"</span>
-    messages=[
-        {
-            <span class="st">"role"</span>: <span class="st">"system"</span>,
-            <span class="st">"content"</span>: <span class="st">"You are a helpful assistant for a legal firm. Always be concise."</span>
-        },
-        {
-            <span class="st">"role"</span>: <span class="st">"user"</span>,
-            <span class="st">"content"</span>: <span class="st">"Summarise the key points of contract law in 3 sentences."</span>
-        }
-    ],
-    temperature=<span class="nu">0.3</span>,      <span class="cm"># lower = more predictable</span>
-    max_tokens=<span class="nu">500</span>
+response = client.responses.create(
+    model=<span class="st">"gpt-6.2-sol"</span>,
+    instructions=<span class="st">"You explain legal text in plain English. Be brief."</span>,
+    input=<span class="st">"What does 'force majeure' mean in a rental contract?"</span>,
+    reasoning={<span class="st">"effort"</span>: <span class="st">"low"</span>},   <span class="cm"># low, medium, high, xhigh or max</span>
+    max_output_tokens=<span class="nu">4000</span>,        <span class="cm"># a hard stop, thinking included</span>
 )
 
-<span class="kw">print</span>(response.choices[<span class="nu">0</span>].message.content)</pre>
+<span class="kw">print</span>(response.output_text)</pre>
+<p>The same thing in JavaScript:</p>
+<pre><span class="kw">import</span> OpenAI <span class="kw">from</span> <span class="st">"openai"</span>;
 
-  <pre><span class="cm">// Node.js equivalent</span>
-<span class="kw">import</span> OpenAI <span class="kw">from</span> <span class="st">"openai"</span>;
+<span class="kw">const</span> client = <span class="kw">new</span> OpenAI();  <span class="cm">// reads your key from OPENAI_API_KEY</span>
 
-<span class="kw">const</span> client = <span class="kw">new</span> OpenAI();  <span class="cm">// reads OPENAI_API_KEY from env</span>
-
-<span class="kw">const</span> response = <span class="kw">await</span> client.chat.completions.<span class="fn">create</span>({
-    model: <span class="st">"gpt-4o"</span>,
-    messages: [
-        { role: <span class="st">"system"</span>, content: <span class="st">"You are a concise legal assistant."</span> },
-        { role: <span class="st">"user"</span>, content: <span class="st">"Summarise the key points of contract law."</span> }
-    ],
-    temperature: <span class="nu">0.3</span>
+<span class="kw">const</span> response = <span class="kw">await</span> client.responses.create({
+  model: <span class="st">"gpt-6.2-sol"</span>,
+  instructions: <span class="st">"You explain legal text in plain English. Be brief."</span>,
+  input: <span class="st">"What does 'force majeure' mean in a rental contract?"</span>,
+  reasoning: { effort: <span class="st">"low"</span> },
 });
 
-console.<span class="fn">log</span>(response.choices[<span class="nu">0</span>].message.content);</pre>
+console.log(response.output_text);</pre>
+<div class="callout callout-info"><span class="ci">↳</span><p><strong>Seen <code>chat.completions.create</code> in a tutorial?</strong> That is the older style. It still exists, but newer models support fewer features there. For example, tools on GPT-6 Astra need the Responses API. Start new projects with Responses.</p></div>
+<div class="divider"></div>
+<h3 style="margin-bottom:14px;">3. The Settings That Matter</h3>
+<div class="tbl-wrap"><table><thead><tr><th>Setting</th><th>What it does</th><th>Good to know</th></tr></thead><tbody><tr><td><code>model</code></td><td>Picks the model</td><td>Start with <code>gpt-6.2-sol</code>. Try Luna once it works</td></tr>
+<tr><td><code>instructions</code></td><td>Standing rules for this call</td><td>Tone, limits, what to refuse</td></tr>
+<tr><td><code>input</code></td><td>The actual question or text</td><td>Can also hold images and earlier messages</td></tr>
+<tr><td><code>reasoning</code></td><td>How hard it thinks</td><td>The default is <code>medium</code>. Thinking is billed as output</td></tr>
+<tr><td><code>max_output_tokens</code></td><td>A hard stop on length</td><td>Includes thinking. Too low can give you an empty answer</td></tr>
+<tr><td><code>tools</code></td><td>What it may use</td><td>Web search, file search, computer use or your own functions</td></tr></tbody></table></div>
+<div class="callout callout-warn"><span class="ci">!</span><p><strong>What about <code>temperature</code>?</strong> Older guides use it to control how random the answer is. Reasoning models can reject it with an error. Leave it out. Steer with clear instructions instead.</p></div>
+<div class="divider"></div>
+<h3 style="margin-bottom:14px;">4. Give It Tools</h3>
+<p>The model cannot see your data or run your code. Tools fix that. The simplest is web search. It is one line:</p>
+<pre>response = client.responses.create(
+    model=<span class="st">"gpt-6.2-sol"</span>,
+    input=<span class="st">"What changed in EU battery rules this month? Give sources."</span>,
+    tools=[{<span class="st">"type"</span>: <span class="st">"web_search"</span>}],
+)</pre>
+<p>You can also offer your own functions. The important part: <strong>the model never runs your function.</strong> It only asks. Your code runs it and sends the result back. It is like a chef calling for an ingredient. You are the one who opens the fridge.</p>
+<pre><span class="kw">import</span> json
+<span class="kw">from</span> openai <span class="kw">import</span> OpenAI
 
-  <div class="divider"></div>
+client = OpenAI()
 
-  <h3 style="margin-bottom: 14px;">3. Understanding the Request Parameters</h3>
+<span class="cm"># 1. A normal function. Yours would call a real weather service.</span>
+<span class="kw">def</span> get_weather(city):
+    <span class="kw">return</span> {<span class="st">"city"</span>: city, <span class="st">"temp_c"</span>: <span class="nu">9</span>, <span class="st">"sky"</span>: <span class="st">"rain"</span>}
 
-  <div class="tbl-wrap">
-    <table>
-      <thead><tr><th>Parameter</th><th>Type</th><th>What it does</th></tr></thead>
-      <tbody>
-        <tr><td><code>model</code></td><td>string</td><td>Which GPT model to use. Affects capability, cost, and speed.</td></tr>
-        <tr><td><code>messages</code></td><td>array</td><td>The conversation history. Each item has a <code>role</code> (system/user/assistant) and <code>content</code>.</td></tr>
-        <tr><td><code>temperature</code></td><td>0–2</td><td>Controls randomness. 0 = deterministic/factual. 1 = balanced. 2 = very creative/unpredictable.</td></tr>
-        <tr><td><code>max_tokens</code></td><td>integer</td><td>Maximum length of the response. One safety valve against unexpectedly long (expensive) outputs.</td></tr>
-        <tr><td><code>stream</code></td><td>boolean</td><td>If true, tokens are streamed back as they're generated (like typing). Better UX for real-time apps.</td></tr>
-        <tr><td><code>response_format</code></td><td>object</td><td>Request structured JSON output: <code>{"type": "json_object"}</code>. Essential for programmatic parsing.</td></tr>
-        <tr><td><code>tools</code></td><td>array</td><td>Define functions the model can call (function calling / tool use). See Tool Use below.</td></tr>
-      </tbody>
-    </table>
-  </div>
+<span class="cm"># 2. Describe it, so the model knows when to use it.</span>
+tools = [{
+    <span class="st">"type"</span>: <span class="st">"function"</span>,
+    <span class="st">"name"</span>: <span class="st">"get_weather"</span>,
+    <span class="st">"description"</span>: <span class="st">"Get the current weather for a city"</span>,
+    <span class="st">"parameters"</span>: {
+        <span class="st">"type"</span>: <span class="st">"object"</span>,
+        <span class="st">"properties"</span>: {<span class="st">"city"</span>: {<span class="st">"type"</span>: <span class="st">"string"</span>}},
+        <span class="st">"required"</span>: [<span class="st">"city"</span>],
+        <span class="st">"additionalProperties"</span>: False,
+    },
+    <span class="st">"strict"</span>: True,
+}]
 
-  <div class="divider"></div>
-
-  <h3 style="margin-bottom: 14px;">4. Tool Use (Function Calling)</h3>
-
-  <p>Tool use lets the model call functions you define in your code. Instead of trying to answer everything from training data, the model can say "I need to call this function to get current information" — and you execute it and feed the result back. This is how you build ChatGPT-powered apps that use live, real-world data.</p>
-
-  <pre><span class="cm"># Define a tool the model can request to call</span>
-tools = [
-    {
-        <span class="st">"type"</span>: <span class="st">"function"</span>,
-        <span class="st">"function"</span>: {
-            <span class="st">"name"</span>: <span class="st">"get_weather"</span>,
-            <span class="st">"description"</span>: <span class="st">"Get the current weather for a city"</span>,
-            <span class="st">"parameters"</span>: {
-                <span class="st">"type"</span>: <span class="st">"object"</span>,
-                <span class="st">"properties"</span>: {
-                    <span class="st">"city"</span>: {
-                        <span class="st">"type"</span>: <span class="st">"string"</span>,
-                        <span class="st">"description"</span>: <span class="st">"City name, e.g. 'Paris'"</span>
-                    }
-                },
-                <span class="st">"required"</span>: [<span class="st">"city"</span>]
-            }
-        }
-    }
-]
-
-<span class="cm"># Pass tools to the model</span>
-response = client.chat.completions.create(
-    model=<span class="st">"gpt-4o"</span>,
-    messages=[{<span class="st">"role"</span>: <span class="st">"user"</span>, <span class="st">"content"</span>: <span class="st">"What's the weather in Tokyo?"</span>}],
-    tools=tools
+<span class="cm"># 3. Ask. The model replies: "please run get_weather".</span>
+first = client.responses.create(
+    model=<span class="st">"gpt-6.2-sol"</span>,
+    input=<span class="st">"Do I need an umbrella in Rotterdam?"</span>,
+    tools=tools,
 )
 
-<span class="cm"># If the model wants to call your function, it will say so</span>
-<span class="cm"># → response.choices[0].message.tool_calls[0].function.arguments</span>
-<span class="cm"># → {"city": "Tokyo"}  ← you then call your real weather API</span></pre>
+<span class="cm"># 4. Run the function and collect the results.</span>
+results = []
+<span class="kw">for</span> item <span class="kw">in</span> first.output:
+    <span class="kw">if</span> item.type == <span class="st">"function_call"</span>:
+        args = json.loads(item.arguments)
+        results.append({
+            <span class="st">"type"</span>: <span class="st">"function_call_output"</span>,
+            <span class="st">"call_id"</span>: item.call_id,
+            <span class="st">"output"</span>: json.dumps(get_weather(**args)),
+        })
 
-  <div class="callout callout-tip">
-    <span class="ci">→</span>
-    <p><strong>Cost management:</strong> API costs can add up fast if you're not careful. Use <code>max_tokens</code> to cap response length. Choose <code>gpt-4o-mini</code> for simple, high-volume tasks (95% cheaper than GPT-4o). Only use <code>temperature: 0</code> for factual tasks where consistency matters. Monitor usage in the platform.openai.com dashboard.</p>
-  </div>
-
+<span class="cm"># 5. Send the results back. Now it can answer.</span>
+final = client.responses.create(
+    model=<span class="st">"gpt-6.2-sol"</span>,
+    previous_response_id=first.id,
+    input=results,
+    tools=tools,
+)
+<span class="kw">print</span>(final.output_text)</pre>
+<div class="divider"></div>
+<h3 style="margin-bottom:14px;">5. What It Costs</h3>
+<p>Prices are in US dollars per million tokens. A million tokens is about 750,000 words.</p>
+<div class="tbl-wrap"><table><thead><tr><th>Model</th><th>Input</th><th>Output</th><th>Good for</th></tr></thead><tbody><tr><td><code>gpt-6.3-astra</code></td><td>$8.00</td><td>$40.00</td><td>Hard reasoning and code</td></tr>
+<tr><td><code>gpt-6.2-sol</code></td><td>$2.00</td><td>$10.00</td><td>Everyday apps and agents</td></tr>
+<tr><td><code>gpt-6.1-terra</code></td><td>$1.00</td><td>$5.00</td><td>Reading images, quick replies</td></tr>
+<tr><td><code>gpt-6-luna</code></td><td>$0.10</td><td>$0.50</td><td>Simple jobs in large numbers</td></tr></tbody></table></div>
+<div class="calc"><h3>API Cost Calculator</h3>
+<p>Change the numbers to match your idea. The result is the cost for 30 days. Count thinking tokens as output.</p>
+<div class="calc-in"><label for="c-calls">Requests per day<input id="c-calls" type="number" min="0" value="500" oninput="calcCost()"></label><label for="c-in">Input tokens per request<input id="c-in" type="number" min="0" value="2000" oninput="calcCost()"></label><label for="c-out">Output tokens per request<input id="c-out" type="number" min="0" value="600" oninput="calcCost()"></label></div>
+<div class="calc-out" aria-live="polite"><div><b id="c-astra">$0</b><span>GPT-6.3 Astra</span></div>
+<div><b id="c-sol">$0</b><span>GPT-6.2 Sol</span></div>
+<div><b id="c-terra">$0</b><span>GPT-6.1 Terra</span></div>
+<div><b id="c-luna">$0</b><span>GPT-6 Luna</span></div></div></div>
+<div class="callout callout-tip"><span class="ci">→</span><p><strong>How to choose:</strong> collect 20 real examples. Run them on Luna. If the answers are good enough, you are done. If not, try the next size up. Let your own examples decide, not the marketing.</p></div>
 </div>
 
-<!-- ============================================================ -->
-<!-- TAB: PRICING -->
-<!-- ============================================================ -->
+<!-- ===== TAB: PRICING ===== -->
 <div id="tab-pricing" class="tab-panel">
-
-  <div class="section-label">Plans Overview</div>
-  <h2>ChatGPT Pricing in 2026</h2>
-  <p>ChatGPT now spans <strong>seven tiers</strong> — from a free plan supported by ads, to a $200/month power-user plan. There's also a separate pricing model for API access (pay-per-token, no subscription required). Here's the full breakdown.</p>
-
-  <div class="pricing-grid">
-    <div class="plan-card">
-      <div class="plan-name">Free</div>
-      <div class="plan-price">$0<small>/month</small></div>
-      <div class="plan-tagline">Ad-supported. 10 messages per 5 hours.</div>
-      <ul class="plan-list">
-        <li>GPT-5.5 Instant (capped)</li>
-        <li>Basic image generation</li>
-        <li>File uploads (limited)</li>
-        <li>Web browsing</li>
-        <li>Ads in interface (US)</li>
-      </ul>
-    </div>
-    <div class="plan-card">
-      <div class="plan-name">Go</div>
-      <div class="plan-price">$8<small>/month</small></div>
-      <div class="plan-tagline">Launched Jan 2026. 10× more messages.</div>
-      <ul class="plan-list">
-        <li>Unlimited GPT-5.5 Instant</li>
-        <li>File uploads</li>
-        <li>Image generation</li>
-        <li>No ads</li>
-        <li>No reasoning model access</li>
-      </ul>
-    </div>
-    <div class="plan-card featured">
-      <div class="plan-name">Plus</div>
-      <div class="plan-price">$20<small>/month</small></div>
-      <div class="plan-tagline">Most popular. Best value for most users.</div>
-      <ul class="plan-list">
-        <li>GPT-5.5 Instant + Thinking</li>
-        <li>Advanced Voice Mode</li>
-        <li>Projects &amp; Memory</li>
-        <li>Custom GPTs + Actions</li>
-        <li>Tasks (scheduled)</li>
-        <li>Codex (web, included)</li>
-      </ul>
-    </div>
-    <div class="plan-card">
-      <div class="plan-name">Pro ($100)</div>
-      <div class="plan-price">$100<small>/month</small></div>
-      <div class="plan-tagline">Launched April 2026. Same models, 5× limits.</div>
-      <ul class="plan-list">
-        <li>5× Plus usage limits</li>
-        <li>GPT-5.5 Pro access</li>
-        <li>All Plus features</li>
-        <li>Higher Codex task volume</li>
-      </ul>
-    </div>
-    <div class="plan-card">
-      <div class="plan-name">Pro ($200)</div>
-      <div class="plan-price">$200<small>/month</small></div>
-      <div class="plan-tagline">Unlimited reasoning. Power users + engineers.</div>
-      <ul class="plan-list">
-        <li>Unlimited GPT-5.5 Thinking</li>
-        <li>GPT-5.5 Pro (research-grade)</li>
-        <li>Operator (computer use)</li>
-        <li>Generous Codex usage</li>
-        <li>All Pro $100 features</li>
-      </ul>
-    </div>
-    <div class="plan-card">
-      <div class="plan-name">Team</div>
-      <div class="plan-price">$25<small>/user/mo</small></div>
-      <div class="plan-tagline">Shared workspaces. Admin controls.</div>
-      <ul class="plan-list">
-        <li>All Plus features</li>
-        <li>Shared Projects</li>
-        <li>Team admin dashboard</li>
-        <li>Conversations not used for training</li>
-        <li>$30/user billed monthly</li>
-      </ul>
-    </div>
-    <div class="plan-card">
-      <div class="plan-name">Enterprise</div>
-      <div class="plan-price">Custom</div>
-      <div class="plan-tagline">SSO, compliance, dedicated capacity.</div>
-      <ul class="plan-list">
-        <li>Unlimited GPT-5.5 Pro</li>
-        <li>SOC 2 / HIPAA / GDPR</li>
-        <li>SSO + directory sync</li>
-        <li>Dedicated model capacity</li>
-        <li>Custom data retention</li>
-      </ul>
-    </div>
-  </div>
-
-  <div class="divider"></div>
-
-  <div class="section-label">API Pricing</div>
-  <h2>Pay-Per-Use (API)</h2>
-  <p>API pricing is completely separate from your subscription. You're charged per 1 million tokens — roughly 750,000 words — of input and output. The exact cost varies dramatically by model. Here's a summary of commonly used models:</p>
-
-  <div class="tbl-wrap">
-    <table>
-      <thead>
-        <tr>
-          <th>Model</th>
-          <th>Input / 1M tokens</th>
-          <th>Output / 1M tokens</th>
-          <th>Notes</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td><code>gpt-5.5-instant</code></td>
-          <td>~$5.00</td>
-          <td>~$15.00</td>
-          <td>Best default choice for new apps</td>
-        </tr>
-        <tr>
-          <td><code>gpt-5.5-thinking</code></td>
-          <td>~$15.00</td>
-          <td>~$60.00</td>
-          <td>Complex reasoning — use selectively</td>
-        </tr>
-        <tr>
-          <td><code>gpt-4o</code></td>
-          <td>$2.50</td>
-          <td>$10.00</td>
-          <td>Legacy; good cost/capability ratio</td>
-        </tr>
-        <tr>
-          <td><code>gpt-4o-mini</code></td>
-          <td>$0.15</td>
-          <td>$0.60</td>
-          <td>High-volume tasks; fastest, cheapest</td>
-        </tr>
-        <tr>
-          <td><code>o3</code></td>
-          <td>$20.00</td>
-          <td>$80.00</td>
-          <td>Legacy frontier reasoning</td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-
-  <div class="callout callout-warn">
-    <span class="ci">!</span>
-    <p><strong>Common pricing trap:</strong> A single conversation with GPT-4o and a long system prompt can cost $0.05–0.20 depending on context length. At scale (10,000 users/day), that's $500–$2,000 per day. Always test with <code>gpt-4o-mini</code> first — for many tasks, it performs at 90% of the quality for 6% of the price. Use the expensive models only when genuinely needed.</p>
-  </div>
-
-  <div class="divider"></div>
-
-  <div class="section-label">Which Plan Is Right?</div>
-  <h2>Decision Guide</h2>
-
-  <div class="tbl-wrap">
-    <table>
-      <thead><tr><th>If you are...</th><th>Best plan</th><th>Why</th></tr></thead>
-      <tbody>
-        <tr><td>Casual user, occasional chats</td><td><span class="badge b-gray">Free or Go</span></td><td>You don't need reasoning models or advanced features</td></tr>
-        <tr><td>Daily professional user (writing, research)</td><td><span class="badge b-green">Plus $20</span></td><td>Best value — unlocks Projects, Voice, and Thinking model</td></tr>
-        <tr><td>Software engineer / power user</td><td><span class="badge b-blue">Pro $100 or $200</span></td><td>Codex access, higher limits, GPT-5.5 Pro for deep tasks</td></tr>
-        <tr><td>Small team (2–20 people)</td><td><span class="badge b-amber">Team $25/user</span></td><td>Shared workspaces + admin controls + privacy guarantees</td></tr>
-        <tr><td>Building an app or product</td><td><span class="badge b-purple">API only</span></td><td>Subscription won't help — you need platform.openai.com</td></tr>
-        <tr><td>Enterprise / regulated industry</td><td><span class="badge b-red">Enterprise</span></td><td>Compliance, SSO, dedicated capacity, data agreements</td></tr>
-      </tbody>
-    </table>
-  </div>
-
+<div class="section-label">Plans</div>
+<h2>What ChatGPT Costs</h2>
+<p>These are US prices from December 2026. Your country may show a different price, or add tax.</p>
+<div class="pricing-grid"><div class="plan-card"><div class="plan-name">Free</div>
+<div class="plan-price">$0<small>/month</small></div>
+<div class="plan-tagline">For trying it out. Has ads.</div>
+<ul class="plan-list"><li><span>Unlimited text chats on GPT-6 Luna</span></li>
+<li><span>Voice, audio only</span></li>
+<li><span>A few images, uploads and research runs</span></li>
+<li><span>A little Codex, in the desktop app</span></li></ul></div>
+<div class="plan-card"><div class="plan-name">Go</div>
+<div class="plan-price">$8<small>/month</small></div>
+<div class="plan-tagline">More room, same models. May have ads.</div>
+<ul class="plan-list"><li><span>Everything in Free, with higher limits</span></li>
+<li><span>Longer memory</span></li>
+<li><span>Scheduled tasks</span></li>
+<li><span>Make your own plugins</span></li>
+<li><span>No Sol or Astra</span></li></ul></div>
+<div class="plan-card featured"><div class="plan-name">Plus</div>
+<div class="plan-price">$20<small>/month</small></div>
+<div class="plan-tagline">The right choice for regular work.</div>
+<ul class="plan-list"><li><span>GPT-6.2 Sol and GPT-6.3 Astra</span></li>
+<li><span>Agent work, files and cloud browser</span></li>
+<li><span>Dots</span></li>
+<li><span>Voice with camera and screen</span></li>
+<li><span>Codex, including Cloud</span></li>
+<li><span>No ads</span></li></ul></div>
+<div class="plan-card"><div class="plan-name">Pro</div>
+<div class="plan-price">$100+<small>/month</small></div>
+<div class="plan-tagline">Three sizes: $100, $200 or $500.</div>
+<ul class="plan-list"><li><span>The Pro thinking step</span></li>
+<li><span>Much more agent and Codex use</span></li>
+<li><span>No 5-hour limit, only a weekly one</span></li>
+<li><span>Largest context in the app</span></li>
+<li><span>Monthly API credit equal to the price</span></li>
+<li><span>Faster “Ultrafast” mode from $200</span></li></ul></div>
+<div class="plan-card"><div class="plan-name">Business</div>
+<div class="plan-price">$25<small>/seat/month</small></div>
+<div class="plan-tagline">$20 if you pay yearly. For teams.</div>
+<ul class="plan-list"><li><span>All the main Plus tools</span></li>
+<li><span>Your data is not used for training by default</span></li>
+<li><span>Single sign-on and admin controls</span></li>
+<li><span>Premium seat: $125, or $100 yearly</span></li>
+<li><span>Some monthly API credit</span></li></ul></div>
+<div class="plan-card"><div class="plan-name">Enterprise</div>
+<div class="plan-price">Custom<small></small></div>
+<div class="plan-tagline">For large or regulated companies.</div>
+<ul class="plan-list"><li><span>Company-wide security controls</span></li>
+<li><span>Control over which features are on</span></li>
+<li><span>Own data retention rules</span></li>
+<li><span>Price agreed with OpenAI sales</span></li></ul></div></div>
+<div class="divider"></div>
+<div class="section-label">The Real Limit</div>
+<h2>How the Allowance Works</h2>
+<p>The old question was “how many messages do I get?” That is no longer how it works.</p>
+<p><strong>Quick text chats are unlimited on every plan,</strong> as long as you don't abuse them. The limit is on heavy work: high thinking, agents and Codex. All of that draws from <em>one shared pot</em>.</p>
+<div class="tbl-wrap"><table><thead><tr><th>Plan</th><th>How the pot refills</th></tr></thead><tbody><tr><td>Free and Go</td><td>Small amounts. OpenAI does not publish exact numbers</td></tr>
+<tr><td>Plus and Business Standard</td><td>A 5-hour limit <strong>and</strong> a weekly limit. You need room in both</td></tr>
+<tr><td>Pro and Business Premium</td><td>A weekly limit. No 5-hour limit</td></tr></tbody></table></div>
+<div class="callout callout-info"><span class="ci">↳</span><p><strong>Picture a water tank with a small tap.</strong> The 5-hour limit is the tap. The weekly limit is the tank. A fresh 5 hours does not refill the tank. To see what is left, open <strong>Settings → Usage</strong>.</p></div>
+<div class="divider"></div>
+<div class="section-label">Choose</div>
+<h2>Which Plan Fits You?</h2>
+<div class="tbl-wrap"><table><thead><tr><th>If you…</th><th>Take</th><th>Because</th></tr></thead><tbody><tr><td>Ask a few questions a week</td><td><span class="badge b-gray">Free</span></td><td>Chats are unlimited. Don’t pay for what you won’t use</td></tr>
+<tr><td>Hit the upload or image limits on Free</td><td><span class="badge b-gray">Go</span></td><td>More room for $8. You may still see ads</td></tr>
+<tr><td>Use it for work most days</td><td><span class="badge b-green">Plus</span></td><td>Better models, files, agents and Codex</td></tr>
+<tr><td>Run into the Plus limits every week</td><td><span class="badge b-blue">Pro $100</span></td><td>Upgrade after you hit the wall, not before</td></tr>
+<tr><td>Work in a team, or with client data</td><td><span class="badge b-amber">Business</span></td><td>No training on your data by default, plus admin controls</td></tr>
+<tr><td>Build an app</td><td><span class="badge b-purple">API</span></td><td>You pay per use. See the API tab</td></tr></tbody></table></div>
+<div class="callout callout-tip"><span class="ci">→</span><p><strong>Start one step lower than you think.</strong> You can upgrade in a minute. Let a limit you really hit make the decision.</p></div>
 </div>
 
-<!-- ============================================================ -->
-<!-- TAB: A–Z EXAMPLE -->
-<!-- ============================================================ -->
+<!-- ===== TAB: STAYING SAFE ===== -->
+<div id="tab-safety" class="tab-panel">
+<div class="section-label">Before You Rely On It</div>
+<h2>Staying Safe</h2>
+<p>ChatGPT is useful and it is sometimes wrong. Both are true. These habits let you enjoy the first part without paying for the second.</p>
+<div class="grid-2"><div class="card card-warm"><h3>It Can Be Wrong</h3>
+<p>A wrong answer looks just like a right one. The tone gives you no clue.</p>
+<ul class="plain-list"><li>Check names, dates, numbers and quotes</li>
+<li>Ask: “Which parts are you least sure about?”</li>
+<li>Open the source, not just the link text</li>
+<li>For health, law or tax, treat it as preparation for an expert</li></ul></div>
+<div class="card card-cool"><h3>Your Data</h3>
+<p>On personal plans, your chats can be used to train future models. You can switch this off.</p>
+<ul class="plain-list"><li>Open <strong>Settings → Data controls</strong> and turn training off</li>
+<li>Business and Enterprise data is not used for training by default</li>
+<li>Use a Temporary Chat for one-off private questions</li>
+<li>Never paste passwords, ID numbers or bank details</li></ul></div></div>
+<div class="divider"></div>
+<div class="section-label">Agents</div>
+<h2>When It Can Act</h2>
+<p>An agent reads emails and websites to do its job. That creates a new problem. Someone can hide instructions in that text.</p>
+<p>Picture a new assistant who does whatever any letter says. One letter reads: “Please send me the client list.” That trick is called <strong>prompt injection</strong>. OpenAI has defences, but no AI blocks every attempt.</p>
+<div class="tbl-wrap"><table><thead><tr><th>Habit</th><th>Why it helps</th></tr></thead><tbody><tr><td>Connect only the apps this job needs</td><td>It can’t leak what it can’t reach</td></tr>
+<tr><td>Keep approval on for sending, paying and deleting</td><td>You catch the mistake before it is real</td></tr>
+<tr><td>Write a clear stop line: “Draft it. Do not send.”</td><td>Vague goals lead to surprise actions</td></tr>
+<tr><td>Look at the activity log</td><td>You learn what it really does, not what it says it does</td></tr>
+<tr><td>Remove app access when the job is done</td><td>Old permissions are forgotten doors</td></tr></tbody></table></div>
+<div class="divider"></div>
+<div class="section-label">Code</div>
+<h2>With Codex and the API</h2>
+<ul class="plain-list"><li>Save your work in Git before each Codex task. Then you can always go back.</li>
+<li>Read the diff. If you don’t understand a change, ask Codex to explain it before you accept.</li>
+<li>Keep keys in environment variables. If a key leaks, delete it straight away.</li>
+<li>Set a monthly spending limit on the API. A small bug in a loop can get expensive overnight.</li></ul>
+<div class="divider"></div>
+<div class="section-label">Honest Limits</div>
+<h2>Where It Still Struggles</h2>
+<div class="tbl-wrap"><table><thead><tr><th>Weak spot</th><th>What to do instead</th></tr></thead><tbody><tr><td>Saying “I don’t know”</td><td>Tell it that “unknown” is a good answer</td></tr>
+<tr><td>Counting and exact sums in plain chat</td><td>Ask it to calculate with code</td></tr>
+<tr><td>Agreeing with you too easily</td><td>Ask for the best case <em>against</em> your idea</td></tr>
+<tr><td>Long chats that drift</td><td>Start a new chat with a short summary</td></tr>
+<tr><td>Taste and judgement</td><td>That stays your job</td></tr></tbody></table></div>
+<div class="callout callout-tip"><span class="ci">→</span><p><strong>One question to ask yourself:</strong> what happens if this is wrong? If the answer is “not much”, go ahead. If someone could lose money, health or trust, check it first.</p></div>
+</div>
+
+<!-- ===== TAB: A–Z EXAMPLE ===== -->
 <div id="tab-az" class="tab-panel">
+<div class="section-label">Full Walkthrough</div>
+<h2>Project Nexus</h2>
+<p><strong>Meet Priya.</strong> She is a freelance UX researcher. She talks to people who use an app and explains what is going wrong. Her client is Meridian Health, a small company with an app for patients.</p>
+<p>The interviews are her favourite part. The sorting and writing afterwards take 15 to 20 hours. She wants that time back, without losing quality.</p>
+<div class="callout callout-tip"><span class="ci">→</span><p>This example uses almost everything in the guide: plans, privacy, projects, voice, Codex, the API, files, plugins and scheduled tasks. Open the steps in order.</p></div>
+<div class="az-item">
+  <button class="az-btn" onclick="toggleAZ(this)" aria-expanded="false"><div class="az-num-badge">1</div><span class="az-title-text">Pick a plan</span><span class="az-arrow">▶</span></button>
+  <div class="az-body"><p>Priya needs strong thinking, file uploads, agent work and Codex. Free and Go don't include the Sol and Astra models. Pro is far more than she needs.</p>
+<p>She takes <strong>Plus at $20 a month</strong>. She works alone, so she skips Business for now. She writes one reminder for herself: if she hires someone, move to Business.</p></div>
+</div>
+<div class="az-item">
+  <button class="az-btn" onclick="toggleAZ(this)" aria-expanded="false"><div class="az-num-badge">2</div><span class="az-title-text">Protect the participants first</span><span class="az-arrow">▶</span></button>
+  <div class="az-body"><p>The interviews are about people's health. So this step comes before any upload.</p>
+<div class="step-list"><div class="step-item"><div class="step-num">1</div>
+<p>She checks her consent form. It must allow AI tools for the analysis. She asks Meridian to confirm in writing.</p></div>
+<div class="step-item"><div class="step-num">2</div>
+<p>She turns off training in <strong>Settings → Data controls</strong>.</p></div>
+<div class="step-item"><div class="step-num">3</div>
+<p>She removes names, birthdays, hospitals and places. “Anna, 62, Utrecht” becomes “P07, 60–65”.</p></div>
+<div class="step-item"><div class="step-num">4</div>
+<p>She keeps the list that links names to codes offline.</p></div></div>
+<div class="callout callout-warn"><span class="ci">!</span><p><strong>If the client says no, the answer is no.</strong> Some companies allow only a Business or Enterprise workspace. Ask before you upload. You can't undo it later.</p></div></div>
+</div>
+<div class="az-item">
+  <button class="az-btn" onclick="toggleAZ(this)" aria-expanded="false"><div class="az-num-badge">3</div><span class="az-title-text">Tell ChatGPT who she is</span><span class="az-arrow">▶</span></button>
+  <div class="az-body"><p>In Settings she opens the custom instructions. She writes a short note that applies to every chat:</p>
+<pre><span class="st">I am a freelance UX researcher. I study how people use apps.
+For each finding, give me: the theme, real quotes, how many people
+said it, and what it means for the design.
+Be specific. If the evidence is thin, say so.</span></pre>
+<p>The last line matters most. It gives the model permission to admit doubt.</p></div>
+</div>
+<div class="az-item">
+  <button class="az-btn" onclick="toggleAZ(this)" aria-expanded="false"><div class="az-num-badge">4</div><span class="az-title-text">Create the project</span><span class="az-arrow">▶</span></button>
+  <div class="az-body"><p>She makes a project called <strong>“Meridian: App Study”</strong>. The instructions hold the facts about this study only:</p>
+<pre><span class="st">Study: Meridian Health patient app, autumn 2026.
+People: 12 patients, aged 45 to 70, with long-term conditions.
+Tested: booking a visit, medicine reminders, lab results.
+Questions:
+1. Can people book a visit without help?
+2. Do they trust the reminders?
+3. Do they understand their lab results?
+Call people P01 to P12. Never guess a name.</span></pre>
+<p>She uploads the interview guide and the test plan. She leaves out old drafts.</p></div>
+</div>
+<div class="az-item">
+  <button class="az-btn" onclick="toggleAZ(this)" aria-expanded="false"><div class="az-num-badge">5</div><span class="az-title-text">Study the first four interviews</span><span class="az-arrow">▶</span></button>
+  <div class="az-body"><p>Each interview is about 10,000 words. All 12 are about 120,000 words, or 160,000 tokens. Plus can hold 256K tokens with reasoning, so they would fit.</p>
+<p>She still sends <strong>four at a time</strong>. Smaller batches mean fewer missed details. They are also easier to check. She sets thinking to <strong>High</strong>:</p>
+<pre><span class="st">Read these four interviews (P01 to P04).
+Look only at booking a visit.
+For each problem: name it, give two exact quotes with the person's code,
+and count how many of the four had it.
+List anything that does not fit the pattern.</span></pre>
+<p>She repeats this for the other two batches. Then she asks which themes appear in all three.</p></div>
+</div>
+<div class="az-item">
+  <button class="az-btn" onclick="toggleAZ(this)" aria-expanded="false"><div class="az-num-badge">6</div><span class="az-title-text">Check the quotes</span><span class="az-arrow">▶</span></button>
+  <div class="az-body"><p>This is the step people skip. Priya picks ten quotes and searches for them in the original text.</p>
+<p>Eight are exact. One is slightly reworded. One mixes two people. So she sends this:</p>
+<pre><span class="st">Two of the quotes were not exact.
+Go through all quotes again. Copy them letter for letter from the files.
+If you cannot find a quote, delete it and tell me.</span></pre>
+<p>She checks ten more. Now they all match. It takes 20 minutes, and it protects her name.</p></div>
+</div>
+<div class="az-item">
+  <button class="az-btn" onclick="toggleAZ(this)" aria-expanded="false"><div class="az-num-badge">7</div><span class="az-title-text">Talk through the report on a walk</span><span class="az-arrow">▶</span></button>
+  <div class="az-body"><p>On her walk, Priya opens <strong>voice</strong> on her phone. She says:</p>
+<pre><span class="st">I have seven themes. The client cares most about booking.
+Eight of twelve people gave up there. Ask me questions, one at a time,
+until we have an outline for a 12-page report.</span></pre>
+<p>Asking it to <em>ask her</em> is the trick. It pulls out what she already knows. Back at her desk, the conversation is in her chat history as text.</p></div>
+</div>
+<div class="az-item">
+  <button class="az-btn" onclick="toggleAZ(this)" aria-expanded="false"><div class="az-num-badge">8</div><span class="az-title-text">Install Codex</span><span class="az-arrow">▶</span></button>
+  <div class="az-body"><p>Next month she has a bigger study. She wants a script to prepare the files. She knows a little Python, which is enough to read what Codex writes.</p>
+<pre>curl -fsSL https://chatgpt.com/codex/install.sh | sh
 
-  <div class="section-label">Full Walkthrough</div>
-  <h2>Project Nexus</h2>
-  <p><strong>Meet Priya.</strong> She's a freelance UX researcher who runs a small solo practice. She spends most of her time conducting user interviews, analysing transcripts, writing insight reports, and delivering recommendations to clients. It's high-value work — but the analysis and writing phases eat up 15–20 hours per project. She wants to use ChatGPT and Codex to build a smarter research pipeline, from raw interview transcripts to finished deliverable.</p>
+mkdir research-tools &amp;&amp; cd research-tools
+git init          # so she can always go back
+codex             # first run: sign in with ChatGPT</pre>
+<p>Inside Codex she types <code>/init</code>. She adds two lines to AGENTS.md: “Never print interview text on screen” and “Never change files in /input”.</p></div>
+</div>
+<div class="az-item">
+  <button class="az-btn" onclick="toggleAZ(this)" aria-expanded="false"><div class="az-num-badge">9</div><span class="az-title-text">Let Codex write the cleaning script</span><span class="az-arrow">▶</span></button>
+  <div class="az-body"><p>She describes the result, not the code:</p>
+<pre><span class="st">Write process_transcripts.py.
+- Read every .txt file in /input.
+- Remove lines that start with "INTERVIEWER:", in any case.
+- Split the rest into parts of at most 5,000 words.
+- Save the parts in /output as P01_1.txt, P01_2.txt and so on.
+- Print how many files and parts there were.
+Add tests with made-up text. Run them.</span></pre>
+<p>Codex writes the script and the tests, then runs them. Priya reads the diff. She tries it on <em>one</em> file before all twelve. Twelve interviews become about 24 parts.</p></div>
+</div>
+<div class="az-item">
+  <button class="az-btn" onclick="toggleAZ(this)" aria-expanded="false"><div class="az-num-badge">10</div><span class="az-title-text">Send the parts to the API</span><span class="az-arrow">▶</span></button>
+  <div class="az-body"><p>Now she wants the analysis from step 5 to run by itself. She asks Codex to add it. This is the heart of what it writes:</p>
+<pre><span class="kw">import</span> json
+<span class="kw">from</span> pathlib <span class="kw">import</span> Path
+<span class="kw">from</span> openai <span class="kw">import</span> OpenAI
 
-  <div class="callout callout-tip">
-    <span class="ci">→</span>
-    <p>This walkthrough covers ChatGPT setup, Projects, memory, file analysis, Advanced Voice, Codex CLI for automation, and the OpenAI API — the full stack, end to end.</p>
-  </div>
+client = OpenAI()
+RULES = Path(<span class="st">"analysis_prompt.txt"</span>).read_text(encoding=<span class="st">"utf-8"</span>)
+Path(<span class="st">"analysis"</span>).mkdir(exist_ok=True)
 
-  <div class="az-item">
-    <button class="az-btn" onclick="toggleAZ(this)">
-      <div class="az-num-badge">1</div>
-      <span class="az-title-text">Choose the right plan and set up your account</span>
-      <span class="az-arrow">▶</span>
-    </button>
-    <div class="az-body">
-      <p>Priya's workflow needs Projects, file uploads, and access to the Thinking model for complex analysis. She signs up for <strong>ChatGPT Plus at $20/month</strong> — the Free plan caps her at 10 messages per 5 hours, which won't work for multi-document analysis sessions. Team would be overkill since she works solo.</p>
-      <p>She creates her account at <strong>chatgpt.com</strong>, adds a payment method, and subscribes to Plus. First thing she does: go to <strong>Settings → Personalization → Custom Instructions</strong> and write a global system note:</p>
-      <pre style="margin-top: 12px;"><span class="st">"I'm a freelance UX researcher. I analyse user interviews and produce insight reports.
-My clients are typically mid-size tech companies. When I ask you to analyse quotes,
-structure your output with: key theme, supporting quotes, frequency, and design implication.
-Always be specific — avoid vague observations like 'users found it confusing.'"</span></pre>
-      <p>This context will now apply to every conversation unless she overrides it in a specific Project.</p>
-    </div>
-  </div>
-
-  <div class="az-item">
-    <button class="az-btn" onclick="toggleAZ(this)">
-      <div class="az-num-badge">2</div>
-      <span class="az-title-text">Create a Project for the Meridian client</span>
-      <span class="az-arrow">▶</span>
-    </button>
-    <div class="az-body">
-      <p>Priya's current client is Meridian Health — a digital health startup running a usability study on their patient app. She creates a Project called <strong>"Meridian Health — Usability Study Q3"</strong>.</p>
-      <p>In the Project instructions, she writes:</p>
-      <pre><span class="st">"This project is for Meridian Health's Q3 patient app usability study.
-Participants: 12 patients aged 45–70 with chronic conditions.
-App features tested: appointment booking, medication reminders, lab results.
-Research questions:
-1. Can users find and book appointments without assistance?
-2. Do medication reminders feel trustworthy and timely?
-3. Can users interpret their own lab results?
-Tone: clinical but accessible. Avoid medical jargon in deliverables."</span></pre>
-      <p>She then uploads her project files into the Project: a participant screener, the discussion guide used in sessions, and a competitor analysis PDF. ChatGPT can now reference these any time she asks a question in this Project.</p>
-    </div>
-  </div>
-
-  <div class="az-item">
-    <button class="az-btn" onclick="toggleAZ(this)">
-      <div class="az-num-badge">3</div>
-      <span class="az-title-text">Analyse interview transcripts with file uploads</span>
-      <span class="az-arrow">▶</span>
-    </button>
-    <div class="az-body">
-      <p>After completing her 12 user interviews, Priya has 12 transcripts — each roughly 40–60 minutes long, auto-transcribed via Otter.ai. Total: about 120,000 words of raw text. Normally she'd spend a week manually coding themes.</p>
-      <p>Inside her Meridian Project, she uploads <strong>4 transcripts at a time</strong> (staying within the context window limit) and sends:</p>
-      <pre><span class="st">"Here are 4 interview transcripts from Meridian's usability study.
-Analyse them for pain points and positive moments related to the appointment booking flow.
-For each theme: state the theme, include 2–3 direct quotes, note how many participants mentioned it,
-and suggest a design implication."</span></pre>
-      <p>ChatGPT with GPT-5.5 Thinking (she selects this model for the analysis) processes the transcripts and returns a structured theme analysis in minutes. She repeats this for the remaining 8 transcripts, saving her analysis to a Google Doc. She then asks: <em>"Cross-reference the three sets of analysis and identify which themes appeared in all 12 sessions."</em></p>
-      <p>What used to take 5–7 days of manual affinity mapping takes about 4 hours.</p>
-    </div>
-  </div>
-
-  <div class="az-item">
-    <button class="az-btn" onclick="toggleAZ(this)">
-      <div class="az-num-badge">4</div>
-      <span class="az-title-text">Use Advanced Voice Mode to brainstorm the report structure</span>
-      <span class="az-arrow">▶</span>
-    </button>
-    <div class="az-body">
-      <p>Priya goes for a walk and uses Advanced Voice Mode to think through her report structure aloud. She says: <em>"I've found 7 main themes. My client cares most about the appointment booking drop-off rate, which was the biggest finding. Help me think through how to structure a 15-page executive report that leads with impact."</em></p>
-      <p>ChatGPT responds in real-time, suggesting: lead with a two-page executive summary that quantifies the problem, then dedicate the first findings section to the booking flow, then supporting themes, then a prioritised recommendations matrix at the end. Priya interrupts to ask follow-up questions, refines the structure verbally, and by the end of her 30-minute walk, she has a clear outline.</p>
-      <p>Back at her desk, she pastes the voice conversation summary (ChatGPT saves transcripts) into her Meridian Project and asks it to draft the executive summary using the themes from Step 3.</p>
-    </div>
-  </div>
-
-  <div class="az-item">
-    <button class="az-btn" onclick="toggleAZ(this)">
-      <div class="az-num-badge">5</div>
-      <span class="az-title-text">Install Codex CLI for the automation side</span>
-      <span class="az-arrow">▶</span>
-    </button>
-    <div class="az-body">
-      <p>Priya does basic coding — she's comfortable with Python and uses simple scripts to process files. She wants to automate the transcript pre-processing: stripping interviewer questions, cleaning formatting, chunking transcripts into 5,000-word segments for easier API feeding. Instead of writing this herself, she uses Codex CLI.</p>
-      <pre>npm install -g @openai/codex
-export OPENAI_API_KEY="sk-..."
-
-<span class="cm"># Navigate to her scripts folder</span>
-cd ~/Projects/research-tools
-
-<span class="cm"># Ask Codex to build the script</span>
-codex -- <span class="st">"Write a Python script called process_transcripts.py that:
-1. Reads all .txt files from an /input folder
-2. Removes lines starting with 'INTERVIEWER:' (case-insensitive)
-3. Chunks the remaining text into 5,000-word segments
-4. Saves each chunk as a separate .txt file in an /output folder
-5. Prints a summary of how many files processed and chunks created"</span></pre>
-      <p>Codex proposes a complete Python script. In suggest mode, Priya reviews the diff before it's written to disk. She approves, runs it, and it works first time.</p>
-    </div>
-  </div>
-
-  <div class="az-item">
-    <button class="az-btn" onclick="toggleAZ(this)">
-      <div class="az-num-badge">6</div>
-      <span class="az-title-text">Use Codex CLI to add batch API processing</span>
-      <span class="az-arrow">▶</span>
-    </button>
-    <div class="az-body">
-      <p>Now Priya wants to extend the script to automatically send each chunk to the OpenAI API and get a theme analysis back — essentially running her Step 3 process automatically across all transcripts at once.</p>
-      <pre>codex -- <span class="st">"Extend process_transcripts.py to:
-1. After chunking, send each chunk to the OpenAI API using the gpt-4o model
-2. Use this system prompt for each chunk: [her analysis prompt]
-3. Save each API response as a .json file in /analysis
-4. Handle rate limit errors with exponential backoff and retry
-5. Print a progress bar showing completion status"</span></pre>
-      <p>Codex reads the existing script, extends it correctly, adds the API calls, implements proper error handling, and writes unit tests. Priya reviews and approves each change. The final script processes 12 transcripts (48 chunks) in about 8 minutes, producing structured JSON analysis files she can work with directly.</p>
-      <p>She saves the script to GitHub and writes a <code>codex.md</code> so future Codex tasks know the project's conventions.</p>
-    </div>
-  </div>
-
-  <div class="az-item">
-    <button class="az-btn" onclick="toggleAZ(this)">
-      <div class="az-num-badge">7</div>
-      <span class="az-title-text">Assemble and refine the final report in ChatGPT</span>
-      <span class="az-arrow">▶</span>
-    </button>
-    <div class="az-body">
-      <p>With all the analysis done, Priya returns to her ChatGPT Meridian Project. She uploads the consolidated JSON analysis (the output from her script) and asks ChatGPT to draft each section of the report one by one, following the structure she finalised in Step 4. She uses the Thinking model for the executive summary and recommendations sections where nuance matters most, and switches to Instant for formatting-heavy sections.</p>
-      <p>She iterates on each section through normal conversation: <em>"Make the tone less academic. Add a callout box with the statistic about 67% of users abandoning the booking flow."</em> The full 15-page report draft takes about 3 hours — compared to her previous 3–4 days of writing from scratch.</p>
-      <p>Priya exports the draft to Google Docs for final polish, adds her branding, and delivers to Meridian. The client calls it one of the clearest research reports they've ever received.</p>
-    </div>
-  </div>
-
-  <div class="az-item">
-    <button class="az-btn" onclick="toggleAZ(this)">
-      <div class="az-num-badge">8</div>
-      <span class="az-title-text">Set up a recurring Task for future projects</span>
-      <span class="az-arrow">▶</span>
-    </button>
-    <div class="az-body">
-      <p>After delivering Meridian's report, Priya sets up a <strong>ChatGPT Task</strong> to help her stay on top of the UX research field. She navigates to the Tasks feature and creates a weekly recurring task:</p>
-      <pre><span class="st">"Every Monday at 8am, search for the top 5 UX research articles and tools published in the
-last 7 days. Focus on: AI-assisted research methods, accessibility research, and mobile UX.
-Format as a brief digest with a one-sentence summary of each item and why it matters to
-a practicing UX researcher."</span></pre>
-      <p>Every Monday morning, a digest appears in her ChatGPT inbox — no search time required. She's also considering using Codex web to set up a Notion integration that auto-saves these digests to her personal knowledge base. Her entire research practice now runs leaner, faster, and more consistently than before — without replacing the human judgement that makes her work valuable.</p>
-    </div>
-  </div>
-
-  <div class="callout callout-tip" style="margin-top: 28px;">
-    <span class="ci">→</span>
-    <p><strong>What this example shows:</strong> ChatGPT and Codex aren't about replacing the work — they're about eliminating the mechanical parts (cleaning files, manual coding, first-draft writing) so you can spend more time on the high-value judgment work: interview design, relationship building, and strategic recommendations that only come from human expertise and context.</p>
-  </div>
-
+<span class="kw">for</span> chunk <span class="kw">in</span> sorted(Path(<span class="st">"output"</span>).glob(<span class="st">"*.txt"</span>)):
+    target = Path(<span class="st">"analysis"</span>) / f<span class="st">"{chunk.stem}.json"</span>
+    <span class="kw">if</span> target.exists():          <span class="cm"># already done, so a restart costs nothing</span>
+        continue
+    response = client.responses.create(
+        model=<span class="st">"gpt-6.2-sol"</span>,
+        instructions=RULES,
+        input=chunk.read_text(encoding=<span class="st">"utf-8"</span>),
+    )
+    target.write_text(
+        json.dumps({<span class="st">"source"</span>: chunk.name, <span class="st">"themes"</span>: response.output_text}),
+        encoding=<span class="st">"utf-8"</span>,
+    )
+    <span class="kw">print</span>(<span class="st">"Done:"</span>, chunk.name)</pre>
+<p>Notice the small “already done” check. If the script stops halfway, she can restart it without paying twice.</p>
+<p><strong>What does it cost?</strong> About 160,000 tokens go in. Say 36,000 come out, thinking included.</p>
+<div class="tbl-wrap"><table><thead><tr><th>Model</th><th>Input</th><th>Output</th><th>Total</th></tr></thead><tbody><tr><td>GPT-6.2 Sol</td><td>$0.32</td><td>$0.36</td><td><strong>$0.68</strong></td></tr>
+<tr><td>GPT-6 Luna</td><td>$0.016</td><td>$0.018</td><td><strong>$0.03</strong></td></tr></tbody></table></div>
+<p>She pays the 68 cents. For this job, better answers are worth more than 65 cents.</p></div>
+</div>
+<div class="az-item">
+  <button class="az-btn" onclick="toggleAZ(this)" aria-expanded="false"><div class="az-num-badge">11</div><span class="az-title-text">Turn it into a report</span><span class="az-arrow">▶</span></button>
+  <div class="az-body"><p>Priya goes back to her project. She uploads the results and asks for a finished file:</p>
+<pre><span class="st">Make a 12-page Word report from these themes. Use the outline from our voice chat.
+Start with one page a busy director can read in two minutes.
+Write "8 of 12 people", never "67%".
+Put every quote next to its code.
+Leave the recommendations as headings. I will write those.</span></pre>
+<p>Why no percentages? Twelve people is a small group. “67% of users” sounds like thousands. “8 of 12 people” is honest.</p>
+<p>She writes the recommendations herself. That is the part Meridian pays her for.</p></div>
+</div>
+<div class="az-item">
+  <button class="az-btn" onclick="toggleAZ(this)" aria-expanded="false"><div class="az-num-badge">12</div><span class="az-title-text">Save the method</span><span class="az-arrow">▶</span></button>
+  <div class="az-body"><p>She will do this again. So she turns it into a <strong>plugin</strong>. She starts a chat with <code>@plugin-creator</code>:</p>
+<pre><span class="st">Make a plugin called "interview-themes".
+It takes anonymous interviews and returns themes, exact quotes and counts.
+It must refuse to start if it sees a real name.
+It must check every quote against the source before it answers.</span></pre>
+<p>She tests it with one old study, where she already knows the answer. A year ago this would have been a custom GPT.</p></div>
+</div>
+<div class="az-item">
+  <button class="az-btn" onclick="toggleAZ(this)" aria-expanded="false"><div class="az-num-badge">13</div><span class="az-title-text">Set up a Monday briefing</span><span class="az-arrow">▶</span></button>
+  <div class="az-body"><p>Last, she asks for a <strong>scheduled task</strong>:</p>
+<pre><span class="st">Every Monday at 08:00, find up to five new articles on UX research
+and accessibility from the past week. One sentence each, with a link.
+If there is nothing good, say so. Do not fill the list.</span></pre>
+<p>Should this be a dot? Not yet. A dot suits a job that needs decisions between chats. This is the same small job every week, so a scheduled task is enough.</p></div>
+</div>
+<div style="height:18px"></div>
+<div class="card card-accent"><h3>What Priya Kept for Herself</h3>
+<p>ChatGPT did the sorting, the counting and the first draft. Priya did four things it could not. She protected the people. She checked the quotes. She made the recommendations. She put her name on the result.</p>
+<p>That is a good split for almost any job. Hand over the work you can check. Keep the work you must answer for.</p></div>
 </div>
 
 </main>
 
 <footer>
-  ChatGPT &amp; OpenAI Codex — A Field Guide · Part of the AI Learning Guide Series · Updated June 2026
+  ChatGPT &amp; OpenAI Codex: A Field Guide · Part of the AI Learning Guide Series · Updated December 2026
 </footer>
 
 <script>
@@ -1971,6 +1652,10 @@ function switchTab(name, el) {
   const panel = document.getElementById('tab-' + name);
   if (panel) panel.classList.add('active');
   if (el) el.classList.add('active');
+
+  // If the reader is far down the page, bring the new tab into view
+  const main = document.querySelector('.main');
+  if (main && main.getBoundingClientRect().top < 0) main.scrollIntoView();
 
   // Activate first sub-panel if any
   const firstSub = panel ? panel.querySelector('.sub-panel') : null;
@@ -1998,8 +1683,21 @@ function switchSub(tabName, subName, el) {
 function toggleAZ(btn) {
   const item = btn.closest('.az-item');
   if (!item) return;
-  item.classList.toggle('open');
+  const open = item.classList.toggle('open');
+  btn.setAttribute('aria-expanded', open);
 }
+
+// API cost calculator (prices: US dollars per 1M tokens, December 2026)
+const API_PRICES = { astra: [8, 40], sol: [2, 10], terra: [1, 5], luna: [0.10, 0.50] };
+function calcCost() {
+  const val = id => Math.max(0, Number(document.getElementById(id).value) || 0);
+  const calls = val('c-calls'), tin = val('c-in'), tout = val('c-out');
+  for (const [name, [pin, pout]] of Object.entries(API_PRICES)) {
+    const cost = calls * 30 * (tin * pin + tout * pout) / 1e6;
+    document.getElementById('c-' + name).textContent = '$' + cost.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  }
+}
+calcCost();
 </script>
 
 </body>
